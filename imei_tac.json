@@ -1,0 +1,126 @@
+{
+  "version": "2026.12.25.1",
+  "updated_at": "2026-12-25T07:30:00Z",
+  "entries": [
+    {
+      "tac": "35391810",
+      "brand": "Apple",
+      "model": "iPhone 13",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35404810",
+      "brand": "Apple",
+      "model": "iPhone 14",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35693803",
+      "brand": "Apple",
+      "model": "iPhone 15",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35940008",
+      "brand": "Samsung",
+      "model": "Galaxy S23",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35824005",
+      "brand": "Samsung",
+      "model": "Galaxy S24",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35569211",
+      "brand": "Google",
+      "model": "Pixel 7",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35280911",
+      "brand": "Google",
+      "model": "Pixel 8",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35461210",
+      "brand": "Samsung",
+      "model": "Galaxy A54 5G",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35163689",
+      "brand": "Apple",
+      "model": "iPhone 15 Pro",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35224561",
+      "brand": "Apple",
+      "model": "iPhone 16",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35094821",
+      "brand": "Samsung",
+      "model": "Galaxy S22",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35348211",
+      "brand": "Samsung",
+      "model": "Galaxy A55 5G",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35481209",
+      "brand": "Google",
+      "model": "Pixel 8a",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35512904",
+      "brand": "Google",
+      "model": "Pixel 9",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "86482106",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 13",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "86591207",
+      "brand": "Xiaomi",
+      "model": "Xiaomi 14",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "86734105",
+      "brand": "OnePlus",
+      "model": "OnePlus 11",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "86841906",
+      "brand": "OnePlus",
+      "model": "OnePlus 12",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35619208",
+      "brand": "Sony",
+      "model": "Xperia 1 V",
+      "vowifi_capable": true
+    },
+    {
+      "tac": "35741009",
+      "brand": "Motorola",
+      "model": "Edge 40 Pro",
+      "vowifi_capable": true
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "version": "2026.12.25.1",
+  "updated_at": "2026-12-25T07:30:00Z",
+  "repository": "https://github.com/wanghy0804/simfabric-data",
+  "raw_base_url": "https://raw.githubusercontent.com/wanghy0804/simfabric-data/main",
+  "datasets": {
+    "balance_catalog": {
+      "path": "balance_catalog.json",
+      "version": "2026.12.25.1",
+      "sha256": "7d72c36afbeea231b518975db1df9215b79d93f8679fa4b5720cb85360e720bd",
+      "count": 95,
+      "description": "Carrier balance and MSISDN query catalog (SMS and USSD only)"
+    },
+    "country_number_prefixes": {
+      "path": "country_number_prefixes.json",
+      "version": "2026.12.25.1",
+      "sha256": "9bc5b8d23772dc16743f292535995365d3a0ea0688cd7c161558f41d3994a70d",
+      "count": 245,
+      "description": "Global ITU E.164 country calling codes, national prefixes, NSN lengths, mobile/fixed/special prefixes, and carrier prefix allocations"
+    },
+    "carriers_iwlan": {
+      "path": "carriers_iwlan.json",
+      "version": "2026.12.25.1",
+      "sha256": "43f909caa1c2fefa539d5ce7423025951fe92f2f67e04b139430d0521c651225",
+      "count": 190,
+      "description": "Global carrier VoWiFi ePDG FQDN, IMS domain, MTU, and IKEv2 profiles"
+    },
+    "call_failure_rules": {
+      "path": "call_failure_rules.json",
+      "version": "2026.12.25.1",
+      "sha256": "7b9c56adfa9294db2dc79e05ac1e348b3ba854d8ac0e187bc4eabeebe144e9df",
+      "count": 63,
+      "description": "Structured outbound call, IMS registration, and SMS/USSD failure attribution rules"
+    },
+    "emergency_numbers": {
+      "path": "emergency_numbers.json",
+      "version": "2026.12.25.1",
+      "sha256": "7e3e8de0ae445f1b6d56e5fc290c8d1e2f2d9c8582386b375e798766d69bce3a",
+      "count": 51,
+      "description": "Global and per-country emergency numbers and carrier service short codes"
+    },
+    "imei_tac": {
+      "path": "imei_tac.json",
+      "version": "2026.12.25.1",
+      "sha256": "3e149d06fcdcbb140818bda1602f8c3036b2d966f292fec1dff0f1507b8d4856",
+      "count": 20,
+      "description": "VoWiFi-capable smartphone GSMA TAC prefixes"
+    }
+  }
+}

@@ -1,0 +1,4187 @@
+{
+  "version": "2026.12.25.1",
+  "updated_at": "2026-12-25T07:30:00Z",
+  "provenance": "AOSP Iwlan defaults (ePDG FQDN from the home PLMN, DPD 120 s, NAT-T keepalive 20 s) with 3GPP TS 23.003 PLMN-derived ePDG and IMS domains; operator-published FQDNs where known. Unverified until canary-tested.",
+  "carriers": [
+    {
+      "mcc": "310",
+      "mnc": "260",
+      "country_iso2": "US",
+      "name": "T-Mobile US",
+      "epdg_fqdn": "epdg.epc.mnc260.mcc310.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc260.mcc310.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "310",
+      "mnc": "410",
+      "country_iso2": "US",
+      "name": "AT&T Mobility",
+      "epdg_fqdn": "epdg.epc.att.net",
+      "ims_domain": "ims.mnc410.mcc310.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "311",
+      "mnc": "480",
+      "country_iso2": "US",
+      "name": "Verizon Wireless",
+      "epdg_fqdn": "wo.vzwwo.com",
+      "ims_domain": "vzims.com",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "310",
+      "mnc": "120",
+      "country_iso2": "US",
+      "name": "Sprint (T-Mobile US)",
+      "epdg_fqdn": "epdg.epc.mnc120.mcc310.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc120.mcc310.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "311",
+      "mnc": "580",
+      "country_iso2": "US",
+      "name": "UScellular",
+      "epdg_fqdn": "epdg.epc.mnc580.mcc311.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc580.mcc311.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "313",
+      "mnc": "340",
+      "country_iso2": "US",
+      "name": "Boost Mobile (Dish Wireless)",
+      "epdg_fqdn": "epdg.epc.mnc340.mcc313.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc340.mcc313.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "310",
+      "mnc": "150",
+      "country_iso2": "US",
+      "name": "Cricket Wireless",
+      "epdg_fqdn": "epdg.epc.att.net",
+      "ims_domain": "ims.mnc150.mcc310.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "720",
+      "country_iso2": "CA",
+      "name": "Rogers Wireless",
+      "epdg_fqdn": "epdg.epc.mnc720.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc720.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "610",
+      "country_iso2": "CA",
+      "name": "Bell Mobility",
+      "epdg_fqdn": "epdg.epc.mnc610.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc610.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "220",
+      "country_iso2": "CA",
+      "name": "Telus Mobility",
+      "epdg_fqdn": "epdg.epc.mnc220.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc220.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "490",
+      "country_iso2": "CA",
+      "name": "Freedom Mobile",
+      "epdg_fqdn": "epdg.epc.mnc490.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc490.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "500",
+      "country_iso2": "CA",
+      "name": "Videotron",
+      "epdg_fqdn": "epdg.epc.mnc500.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc500.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "780",
+      "country_iso2": "CA",
+      "name": "SaskTel",
+      "epdg_fqdn": "epdg.epc.mnc780.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc780.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "302",
+      "mnc": "370",
+      "country_iso2": "CA",
+      "name": "Fido",
+      "epdg_fqdn": "epdg.epc.mnc370.mcc302.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc370.mcc302.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "10",
+      "country_iso2": "GB",
+      "name": "O2 UK",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "15",
+      "country_iso2": "GB",
+      "name": "Vodafone UK",
+      "epdg_fqdn": "epdg.epc.mnc015.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc015.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "20",
+      "country_iso2": "GB",
+      "name": "Three UK",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "30",
+      "country_iso2": "GB",
+      "name": "EE",
+      "epdg_fqdn": "epdg.epc.mnc030.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc030.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "33",
+      "country_iso2": "GB",
+      "name": "EE (Orange)",
+      "epdg_fqdn": "epdg.epc.mnc033.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc033.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "234",
+      "mnc": "57",
+      "country_iso2": "GB",
+      "name": "Sky Mobile",
+      "epdg_fqdn": "epdg.epc.mnc057.mcc234.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc057.mcc234.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "262",
+      "mnc": "01",
+      "country_iso2": "DE",
+      "name": "Telekom Deutschland",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc262.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc262.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "262",
+      "mnc": "02",
+      "country_iso2": "DE",
+      "name": "Vodafone Germany",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc262.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc262.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "262",
+      "mnc": "03",
+      "country_iso2": "DE",
+      "name": "Telefonica Germany (E-Plus)",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc262.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc262.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "262",
+      "mnc": "07",
+      "country_iso2": "DE",
+      "name": "O2 Germany",
+      "epdg_fqdn": "epdg.epc.mnc007.mcc262.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc007.mcc262.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "262",
+      "mnc": "23",
+      "country_iso2": "DE",
+      "name": "1&1 Mobilfunk",
+      "epdg_fqdn": "epdg.epc.mnc023.mcc262.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc023.mcc262.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "208",
+      "mnc": "01",
+      "country_iso2": "FR",
+      "name": "Orange France",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc208.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc208.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "208",
+      "mnc": "10",
+      "country_iso2": "FR",
+      "name": "SFR",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc208.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc208.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "208",
+      "mnc": "15",
+      "country_iso2": "FR",
+      "name": "Free Mobile",
+      "epdg_fqdn": "epdg.epc.mnc015.mcc208.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc015.mcc208.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "208",
+      "mnc": "20",
+      "country_iso2": "FR",
+      "name": "Bouygues Telecom",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc208.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc208.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "10",
+      "country_iso2": "JP",
+      "name": "NTT docomo",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "20",
+      "country_iso2": "JP",
+      "name": "SoftBank",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "50",
+      "country_iso2": "JP",
+      "name": "KDDI au",
+      "epdg_fqdn": "epdg.epc.mnc050.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc050.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "51",
+      "country_iso2": "JP",
+      "name": "KDDI au (LTE)",
+      "epdg_fqdn": "epdg.epc.mnc051.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc051.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "11",
+      "country_iso2": "JP",
+      "name": "Rakuten Mobile",
+      "epdg_fqdn": "epdg.epc.mnc011.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc011.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "440",
+      "mnc": "00",
+      "country_iso2": "JP",
+      "name": "Y!mobile",
+      "epdg_fqdn": "epdg.epc.mnc000.mcc440.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc000.mcc440.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "450",
+      "mnc": "05",
+      "country_iso2": "KR",
+      "name": "SK Telecom",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc450.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc450.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "450",
+      "mnc": "08",
+      "country_iso2": "KR",
+      "name": "KT",
+      "epdg_fqdn": "epdg.epc.mnc008.mcc450.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc008.mcc450.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "450",
+      "mnc": "06",
+      "country_iso2": "KR",
+      "name": "LG U+",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc450.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc450.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "525",
+      "mnc": "01",
+      "country_iso2": "SG",
+      "name": "Singtel",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc525.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc525.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "525",
+      "mnc": "03",
+      "country_iso2": "SG",
+      "name": "M1",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc525.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc525.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "525",
+      "mnc": "05",
+      "country_iso2": "SG",
+      "name": "StarHub",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc525.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc525.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "525",
+      "mnc": "10",
+      "country_iso2": "SG",
+      "name": "SIMBA Telecom",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc525.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc525.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "454",
+      "mnc": "00",
+      "country_iso2": "HK",
+      "name": "CSL Hong Kong",
+      "epdg_fqdn": "epdg.epc.mnc000.mcc454.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc000.mcc454.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "454",
+      "mnc": "03",
+      "country_iso2": "HK",
+      "name": "3 Hong Kong",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc454.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc454.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "454",
+      "mnc": "06",
+      "country_iso2": "HK",
+      "name": "SmarTone",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc454.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc454.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "454",
+      "mnc": "12",
+      "country_iso2": "HK",
+      "name": "China Mobile Hong Kong",
+      "epdg_fqdn": "epdg.epc.mnc012.mcc454.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc012.mcc454.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "454",
+      "mnc": "19",
+      "country_iso2": "HK",
+      "name": "PCCW Mobile",
+      "epdg_fqdn": "epdg.epc.mnc019.mcc454.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc019.mcc454.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "466",
+      "mnc": "92",
+      "country_iso2": "TW",
+      "name": "Chunghwa Telecom",
+      "epdg_fqdn": "epdg.epc.mnc092.mcc466.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc092.mcc466.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "466",
+      "mnc": "97",
+      "country_iso2": "TW",
+      "name": "Taiwan Mobile",
+      "epdg_fqdn": "epdg.epc.mnc097.mcc466.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc097.mcc466.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "466",
+      "mnc": "01",
+      "country_iso2": "TW",
+      "name": "Far EasTone",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc466.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc466.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "466",
+      "mnc": "89",
+      "country_iso2": "TW",
+      "name": "Taiwan Star Telecom",
+      "epdg_fqdn": "epdg.epc.mnc089.mcc466.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc089.mcc466.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "460",
+      "mnc": "00",
+      "country_iso2": "CN",
+      "name": "China Mobile",
+      "epdg_fqdn": "epdg.epc.mnc000.mcc460.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc000.mcc460.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": false,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "460",
+      "mnc": "01",
+      "country_iso2": "CN",
+      "name": "China Unicom",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc460.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc460.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": false,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "460",
+      "mnc": "11",
+      "country_iso2": "CN",
+      "name": "China Telecom",
+      "epdg_fqdn": "epdg.epc.mnc011.mcc460.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc011.mcc460.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": false,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "460",
+      "mnc": "15",
+      "country_iso2": "CN",
+      "name": "China Broadnet",
+      "epdg_fqdn": "epdg.epc.mnc015.mcc460.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc015.mcc460.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": false,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "404",
+      "mnc": "10",
+      "country_iso2": "IN",
+      "name": "Airtel Delhi",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc404.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc404.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "404",
+      "mnc": "92",
+      "country_iso2": "IN",
+      "name": "Airtel Mumbai",
+      "epdg_fqdn": "epdg.epc.mnc092.mcc404.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc092.mcc404.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "405",
+      "mnc": "872",
+      "country_iso2": "IN",
+      "name": "Jio Delhi",
+      "epdg_fqdn": "epdg.epc.mnc872.mcc405.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc872.mcc405.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "405",
+      "mnc": "869",
+      "country_iso2": "IN",
+      "name": "Jio Mumbai",
+      "epdg_fqdn": "epdg.epc.mnc869.mcc405.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc869.mcc405.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "404",
+      "mnc": "11",
+      "country_iso2": "IN",
+      "name": "Vi (Vodafone Idea) Delhi",
+      "epdg_fqdn": "epdg.epc.mnc011.mcc404.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc011.mcc404.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "404",
+      "mnc": "20",
+      "country_iso2": "IN",
+      "name": "Vi (Vodafone Idea) Mumbai",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc404.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc404.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "204",
+      "mnc": "04",
+      "country_iso2": "NL",
+      "name": "Vodafone Netherlands",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc204.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc204.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "204",
+      "mnc": "08",
+      "country_iso2": "NL",
+      "name": "KPN",
+      "epdg_fqdn": "epdg.epc.mnc008.mcc204.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc008.mcc204.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "204",
+      "mnc": "16",
+      "country_iso2": "NL",
+      "name": "Odido (T-Mobile NL)",
+      "epdg_fqdn": "epdg.epc.mnc016.mcc204.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc016.mcc204.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "204",
+      "mnc": "20",
+      "country_iso2": "NL",
+      "name": "Odido (Orange NL)",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc204.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc204.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "204",
+      "mnc": "02",
+      "country_iso2": "NL",
+      "name": "Tele2 Netherlands",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc204.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc204.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "240",
+      "mnc": "01",
+      "country_iso2": "SE",
+      "name": "Telia Sweden",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc240.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc240.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "240",
+      "mnc": "02",
+      "country_iso2": "SE",
+      "name": "Tre Sweden",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc240.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc240.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "240",
+      "mnc": "07",
+      "country_iso2": "SE",
+      "name": "Tele2 Sweden",
+      "epdg_fqdn": "epdg.epc.mnc007.mcc240.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc007.mcc240.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "240",
+      "mnc": "08",
+      "country_iso2": "SE",
+      "name": "Telenor Sweden",
+      "epdg_fqdn": "epdg.epc.mnc008.mcc240.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc008.mcc240.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "242",
+      "mnc": "01",
+      "country_iso2": "NO",
+      "name": "Telenor Norway",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc242.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc242.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "242",
+      "mnc": "02",
+      "country_iso2": "NO",
+      "name": "Telia Norway",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc242.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc242.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "242",
+      "mnc": "14",
+      "country_iso2": "NO",
+      "name": "Ice",
+      "epdg_fqdn": "epdg.epc.mnc014.mcc242.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc014.mcc242.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "238",
+      "mnc": "01",
+      "country_iso2": "DK",
+      "name": "TDC (Nuuday)",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc238.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc238.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "238",
+      "mnc": "02",
+      "country_iso2": "DK",
+      "name": "Telenor Denmark",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc238.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc238.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "238",
+      "mnc": "06",
+      "country_iso2": "DK",
+      "name": "3 Denmark",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc238.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc238.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "238",
+      "mnc": "20",
+      "country_iso2": "DK",
+      "name": "Telia Denmark",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc238.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc238.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "244",
+      "mnc": "05",
+      "country_iso2": "FI",
+      "name": "Elisa",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc244.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc244.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "244",
+      "mnc": "91",
+      "country_iso2": "FI",
+      "name": "Telia Finland",
+      "epdg_fqdn": "epdg.epc.mnc091.mcc244.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc091.mcc244.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "244",
+      "mnc": "12",
+      "country_iso2": "FI",
+      "name": "DNA",
+      "epdg_fqdn": "epdg.epc.mnc012.mcc244.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc012.mcc244.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "228",
+      "mnc": "01",
+      "country_iso2": "CH",
+      "name": "Swisscom",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc228.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc228.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "228",
+      "mnc": "02",
+      "country_iso2": "CH",
+      "name": "Sunrise",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc228.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc228.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "228",
+      "mnc": "03",
+      "country_iso2": "CH",
+      "name": "Salt",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc228.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc228.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "232",
+      "mnc": "01",
+      "country_iso2": "AT",
+      "name": "A1 Telekom Austria",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc232.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc232.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "232",
+      "mnc": "03",
+      "country_iso2": "AT",
+      "name": "Magenta Telekom",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc232.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc232.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "232",
+      "mnc": "05",
+      "country_iso2": "AT",
+      "name": "Drei Austria (Orange)",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc232.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc232.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "232",
+      "mnc": "10",
+      "country_iso2": "AT",
+      "name": "Drei Austria",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc232.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc232.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "214",
+      "mnc": "01",
+      "country_iso2": "ES",
+      "name": "Vodafone Spain",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc214.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc214.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "214",
+      "mnc": "03",
+      "country_iso2": "ES",
+      "name": "Orange Spain",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc214.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc214.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "214",
+      "mnc": "07",
+      "country_iso2": "ES",
+      "name": "Movistar",
+      "epdg_fqdn": "epdg.epc.mnc007.mcc214.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc007.mcc214.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "214",
+      "mnc": "04",
+      "country_iso2": "ES",
+      "name": "Yoigo",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc214.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc214.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "222",
+      "mnc": "01",
+      "country_iso2": "IT",
+      "name": "TIM",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc222.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc222.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "222",
+      "mnc": "10",
+      "country_iso2": "IT",
+      "name": "Vodafone Italy",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc222.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc222.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "222",
+      "mnc": "88",
+      "country_iso2": "IT",
+      "name": "WindTre",
+      "epdg_fqdn": "epdg.epc.mnc088.mcc222.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc088.mcc222.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "222",
+      "mnc": "50",
+      "country_iso2": "IT",
+      "name": "Iliad Italy",
+      "epdg_fqdn": "epdg.epc.mnc050.mcc222.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc050.mcc222.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "260",
+      "mnc": "01",
+      "country_iso2": "PL",
+      "name": "Plus",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc260.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc260.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "260",
+      "mnc": "02",
+      "country_iso2": "PL",
+      "name": "T-Mobile Poland",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc260.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc260.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "260",
+      "mnc": "03",
+      "country_iso2": "PL",
+      "name": "Orange Poland",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc260.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc260.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "260",
+      "mnc": "06",
+      "country_iso2": "PL",
+      "name": "Play",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc260.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc260.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "724",
+      "mnc": "05",
+      "country_iso2": "BR",
+      "name": "Claro Brazil",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc724.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc724.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "724",
+      "mnc": "06",
+      "country_iso2": "BR",
+      "name": "Vivo",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc724.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc724.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "724",
+      "mnc": "02",
+      "country_iso2": "BR",
+      "name": "TIM Brasil",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc724.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc724.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "724",
+      "mnc": "31",
+      "country_iso2": "BR",
+      "name": "Oi",
+      "epdg_fqdn": "epdg.epc.mnc031.mcc724.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc031.mcc724.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "334",
+      "mnc": "020",
+      "country_iso2": "MX",
+      "name": "Telcel",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc334.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc334.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "334",
+      "mnc": "030",
+      "country_iso2": "MX",
+      "name": "Movistar Mexico",
+      "epdg_fqdn": "epdg.epc.mnc030.mcc334.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc030.mcc334.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "334",
+      "mnc": "050",
+      "country_iso2": "MX",
+      "name": "AT&T Mexico",
+      "epdg_fqdn": "epdg.epc.mnc050.mcc334.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc050.mcc334.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "424",
+      "mnc": "02",
+      "country_iso2": "AE",
+      "name": "e& (Etisalat)",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc424.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc424.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "424",
+      "mnc": "03",
+      "country_iso2": "AE",
+      "name": "du",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc424.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc424.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "420",
+      "mnc": "01",
+      "country_iso2": "SA",
+      "name": "stc",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc420.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc420.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "420",
+      "mnc": "03",
+      "country_iso2": "SA",
+      "name": "Mobily",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc420.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc420.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "420",
+      "mnc": "04",
+      "country_iso2": "SA",
+      "name": "Zain Saudi Arabia",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc420.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc420.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "520",
+      "mnc": "03",
+      "country_iso2": "TH",
+      "name": "AIS",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc520.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc520.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "520",
+      "mnc": "04",
+      "country_iso2": "TH",
+      "name": "TrueMove H",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc520.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc520.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "520",
+      "mnc": "05",
+      "country_iso2": "TH",
+      "name": "dtac",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc520.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc520.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "502",
+      "mnc": "12",
+      "country_iso2": "MY",
+      "name": "Maxis",
+      "epdg_fqdn": "epdg.epc.mnc012.mcc502.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc012.mcc502.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "502",
+      "mnc": "13",
+      "country_iso2": "MY",
+      "name": "CelcomDigi (Celcom)",
+      "epdg_fqdn": "epdg.epc.mnc013.mcc502.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc013.mcc502.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "502",
+      "mnc": "16",
+      "country_iso2": "MY",
+      "name": "CelcomDigi (Digi)",
+      "epdg_fqdn": "epdg.epc.mnc016.mcc502.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc016.mcc502.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "502",
+      "mnc": "18",
+      "country_iso2": "MY",
+      "name": "U Mobile",
+      "epdg_fqdn": "epdg.epc.mnc018.mcc502.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc018.mcc502.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "510",
+      "mnc": "10",
+      "country_iso2": "ID",
+      "name": "Telkomsel",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc510.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc510.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "510",
+      "mnc": "01",
+      "country_iso2": "ID",
+      "name": "Indosat Ooredoo Hutchison",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc510.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc510.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "510",
+      "mnc": "11",
+      "country_iso2": "ID",
+      "name": "XL Axiata",
+      "epdg_fqdn": "epdg.epc.mnc011.mcc510.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc011.mcc510.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "510",
+      "mnc": "89",
+      "country_iso2": "ID",
+      "name": "Tri Indonesia",
+      "epdg_fqdn": "epdg.epc.mnc089.mcc510.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc089.mcc510.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "515",
+      "mnc": "02",
+      "country_iso2": "PH",
+      "name": "Globe Telecom",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc515.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc515.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "515",
+      "mnc": "03",
+      "country_iso2": "PH",
+      "name": "Smart Communications",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc515.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc515.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "515",
+      "mnc": "66",
+      "country_iso2": "PH",
+      "name": "DITO Telecommunity",
+      "epdg_fqdn": "epdg.epc.mnc066.mcc515.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc066.mcc515.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "452",
+      "mnc": "04",
+      "country_iso2": "VN",
+      "name": "Viettel",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc452.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc452.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "452",
+      "mnc": "01",
+      "country_iso2": "VN",
+      "name": "MobiFone",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc452.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc452.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "452",
+      "mnc": "02",
+      "country_iso2": "VN",
+      "name": "VinaPhone",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc452.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc452.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "530",
+      "mnc": "01",
+      "country_iso2": "NZ",
+      "name": "One NZ",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc530.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc530.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "530",
+      "mnc": "05",
+      "country_iso2": "NZ",
+      "name": "Spark New Zealand",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc530.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc530.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "530",
+      "mnc": "24",
+      "country_iso2": "NZ",
+      "name": "2degrees",
+      "epdg_fqdn": "epdg.epc.mnc024.mcc530.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc024.mcc530.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "505",
+      "mnc": "01",
+      "country_iso2": "AU",
+      "name": "Telstra",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc505.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc505.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "505",
+      "mnc": "02",
+      "country_iso2": "AU",
+      "name": "Optus",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc505.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc505.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "505",
+      "mnc": "03",
+      "country_iso2": "AU",
+      "name": "Vodafone Australia (TPG)",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc505.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc505.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "272",
+      "mnc": "01",
+      "country_iso2": "IE",
+      "name": "Vodafone Ireland",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc272.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc272.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "272",
+      "mnc": "02",
+      "country_iso2": "IE",
+      "name": "Three Ireland (O2)",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc272.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc272.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "272",
+      "mnc": "03",
+      "country_iso2": "IE",
+      "name": "eir",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc272.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc272.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "272",
+      "mnc": "05",
+      "country_iso2": "IE",
+      "name": "Three Ireland",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc272.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc272.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "206",
+      "mnc": "01",
+      "country_iso2": "BE",
+      "name": "Proximus",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc206.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc206.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "206",
+      "mnc": "10",
+      "country_iso2": "BE",
+      "name": "Orange Belgium",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc206.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc206.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "206",
+      "mnc": "20",
+      "country_iso2": "BE",
+      "name": "BASE",
+      "epdg_fqdn": "epdg.epc.mnc020.mcc206.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc020.mcc206.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "268",
+      "mnc": "01",
+      "country_iso2": "PT",
+      "name": "Vodafone Portugal",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc268.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc268.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "268",
+      "mnc": "03",
+      "country_iso2": "PT",
+      "name": "NOS",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc268.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc268.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "268",
+      "mnc": "06",
+      "country_iso2": "PT",
+      "name": "MEO",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc268.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc268.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "230",
+      "mnc": "01",
+      "country_iso2": "CZ",
+      "name": "T-Mobile Czech Republic",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc230.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc230.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "230",
+      "mnc": "02",
+      "country_iso2": "CZ",
+      "name": "O2 Czech Republic",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc230.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc230.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "230",
+      "mnc": "03",
+      "country_iso2": "CZ",
+      "name": "Vodafone Czech Republic",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc230.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc230.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "202",
+      "mnc": "01",
+      "country_iso2": "GR",
+      "name": "Cosmote",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc202.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc202.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "202",
+      "mnc": "05",
+      "country_iso2": "GR",
+      "name": "Vodafone Greece",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc202.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc202.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "202",
+      "mnc": "10",
+      "country_iso2": "GR",
+      "name": "Nova Greece",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc202.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc202.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "216",
+      "mnc": "01",
+      "country_iso2": "HU",
+      "name": "Yettel Hungary",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc216.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc216.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "216",
+      "mnc": "30",
+      "country_iso2": "HU",
+      "name": "Magyar Telekom",
+      "epdg_fqdn": "epdg.epc.mnc030.mcc216.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc030.mcc216.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "216",
+      "mnc": "70",
+      "country_iso2": "HU",
+      "name": "One Hungary",
+      "epdg_fqdn": "epdg.epc.mnc070.mcc216.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc070.mcc216.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "226",
+      "mnc": "01",
+      "country_iso2": "RO",
+      "name": "Vodafone Romania",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc226.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc226.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "226",
+      "mnc": "03",
+      "country_iso2": "RO",
+      "name": "Telekom Romania",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc226.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc226.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "226",
+      "mnc": "05",
+      "country_iso2": "RO",
+      "name": "Digi Romania",
+      "epdg_fqdn": "epdg.epc.mnc005.mcc226.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc005.mcc226.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "226",
+      "mnc": "10",
+      "country_iso2": "RO",
+      "name": "Orange Romania",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc226.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc226.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "286",
+      "mnc": "01",
+      "country_iso2": "TR",
+      "name": "Turkcell",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc286.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc286.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "286",
+      "mnc": "02",
+      "country_iso2": "TR",
+      "name": "Vodafone Turkey",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc286.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc286.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "286",
+      "mnc": "03",
+      "country_iso2": "TR",
+      "name": "Turk Telekom",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc286.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc286.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "425",
+      "mnc": "01",
+      "country_iso2": "IL",
+      "name": "Partner",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc425.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc425.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "425",
+      "mnc": "02",
+      "country_iso2": "IL",
+      "name": "Cellcom Israel",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc425.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc425.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "425",
+      "mnc": "03",
+      "country_iso2": "IL",
+      "name": "Pelephone",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc425.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc425.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "655",
+      "mnc": "01",
+      "country_iso2": "ZA",
+      "name": "Vodacom",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc655.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc655.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "655",
+      "mnc": "02",
+      "country_iso2": "ZA",
+      "name": "Telkom Mobile",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc655.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc655.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "655",
+      "mnc": "07",
+      "country_iso2": "ZA",
+      "name": "Cell C",
+      "epdg_fqdn": "epdg.epc.mnc007.mcc655.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc007.mcc655.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "655",
+      "mnc": "10",
+      "country_iso2": "ZA",
+      "name": "MTN South Africa",
+      "epdg_fqdn": "epdg.epc.mnc010.mcc655.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc010.mcc655.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "722",
+      "mnc": "07",
+      "country_iso2": "AR",
+      "name": "Movistar Argentina",
+      "epdg_fqdn": "epdg.epc.mnc007.mcc722.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc007.mcc722.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "722",
+      "mnc": "310",
+      "country_iso2": "AR",
+      "name": "Claro Argentina",
+      "epdg_fqdn": "epdg.epc.mnc310.mcc722.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc310.mcc722.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "722",
+      "mnc": "34",
+      "country_iso2": "AR",
+      "name": "Personal",
+      "epdg_fqdn": "epdg.epc.mnc034.mcc722.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc034.mcc722.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "730",
+      "mnc": "01",
+      "country_iso2": "CL",
+      "name": "Entel",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc730.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc730.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "730",
+      "mnc": "02",
+      "country_iso2": "CL",
+      "name": "Movistar Chile",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc730.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc730.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "730",
+      "mnc": "03",
+      "country_iso2": "CL",
+      "name": "Claro Chile",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc730.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc730.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "732",
+      "mnc": "101",
+      "country_iso2": "CO",
+      "name": "Claro Colombia",
+      "epdg_fqdn": "epdg.epc.mnc101.mcc732.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc101.mcc732.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "732",
+      "mnc": "103",
+      "country_iso2": "CO",
+      "name": "Tigo Colombia",
+      "epdg_fqdn": "epdg.epc.mnc103.mcc732.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc103.mcc732.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "732",
+      "mnc": "123",
+      "country_iso2": "CO",
+      "name": "Movistar Colombia",
+      "epdg_fqdn": "epdg.epc.mnc123.mcc732.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc123.mcc732.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "427",
+      "mnc": "01",
+      "country_iso2": "QA",
+      "name": "Ooredoo Qatar",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc427.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc427.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "427",
+      "mnc": "02",
+      "country_iso2": "QA",
+      "name": "Vodafone Qatar",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc427.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc427.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "419",
+      "mnc": "02",
+      "country_iso2": "KW",
+      "name": "Zain Kuwait",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc419.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc419.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "419",
+      "mnc": "03",
+      "country_iso2": "KW",
+      "name": "Ooredoo Kuwait",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc419.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc419.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "419",
+      "mnc": "04",
+      "country_iso2": "KW",
+      "name": "stc Kuwait",
+      "epdg_fqdn": "epdg.epc.mnc004.mcc419.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc004.mcc419.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "270",
+      "mnc": "01",
+      "country_iso2": "LU",
+      "name": "POST Luxembourg",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc270.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc270.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "270",
+      "mnc": "77",
+      "country_iso2": "LU",
+      "name": "Tango",
+      "epdg_fqdn": "epdg.epc.mnc077.mcc270.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc077.mcc270.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "270",
+      "mnc": "99",
+      "country_iso2": "LU",
+      "name": "Orange Luxembourg",
+      "epdg_fqdn": "epdg.epc.mnc099.mcc270.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc099.mcc270.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "231",
+      "mnc": "01",
+      "country_iso2": "SK",
+      "name": "Orange Slovensko",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc231.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc231.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "231",
+      "mnc": "02",
+      "country_iso2": "SK",
+      "name": "Slovak Telekom",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc231.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc231.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "231",
+      "mnc": "06",
+      "country_iso2": "SK",
+      "name": "O2 Slovakia",
+      "epdg_fqdn": "epdg.epc.mnc006.mcc231.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc006.mcc231.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "248",
+      "mnc": "01",
+      "country_iso2": "EE",
+      "name": "Telia Estonia",
+      "epdg_fqdn": "epdg.epc.mnc001.mcc248.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc001.mcc248.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "248",
+      "mnc": "02",
+      "country_iso2": "EE",
+      "name": "Elisa Estonia",
+      "epdg_fqdn": "epdg.epc.mnc002.mcc248.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc002.mcc248.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    },
+    {
+      "mcc": "248",
+      "mnc": "03",
+      "country_iso2": "EE",
+      "name": "Tele2 Estonia",
+      "epdg_fqdn": "epdg.epc.mnc003.mcc248.pub.3gppnetwork.org",
+      "ims_domain": "ims.mnc003.mcc248.3gppnetwork.org",
+      "mtu": 1280,
+      "vowifi_supported": true,
+      "ike_profile": {
+        "apn": "ims",
+        "address_family": "ipv4",
+        "dh_groups": [
+          14,
+          19,
+          20
+        ],
+        "dpd_seconds": 120,
+        "keepalive_seconds": 20,
+        "mtu": 1280
+      }
+    }
+  ]
+}

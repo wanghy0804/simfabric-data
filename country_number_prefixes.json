@@ -1,0 +1,6712 @@
+{
+  "version": "2026.12.25.1",
+  "updated_at": "2026-12-25T07:30:00Z",
+  "countries": [
+    {
+      "country_iso2": "AC",
+      "country_name": "AC",
+      "country_name_zh": "",
+      "calling_code": "247",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AD",
+      "country_name": "AD",
+      "country_name_zh": "",
+      "calling_code": "376",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AE",
+      "country_name": "United Arab Emirates",
+      "country_name_zh": "阿联酋",
+      "calling_code": "971",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "424"
+      ],
+      "mobile_prefixes": [
+        "50",
+        "52",
+        "54",
+        "55",
+        "56",
+        "58"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "7",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "e& (Etisalat)",
+          "mcc": "424",
+          "mnc": "02",
+          "prefixes": [
+            "50",
+            "54",
+            "56"
+          ]
+        },
+        {
+          "carrier_name": "du",
+          "mcc": "424",
+          "mnc": "03",
+          "prefixes": [
+            "52",
+            "55",
+            "58"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active."
+    },
+    {
+      "country_iso2": "AF",
+      "country_name": "AF",
+      "country_name_zh": "",
+      "calling_code": "93",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AG",
+      "country_name": "AG",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AI",
+      "country_name": "AI",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AL",
+      "country_name": "AL",
+      "country_name_zh": "",
+      "calling_code": "355",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AM",
+      "country_name": "AM",
+      "country_name_zh": "",
+      "calling_code": "374",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AO",
+      "country_name": "AO",
+      "country_name_zh": "",
+      "calling_code": "244",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AR",
+      "country_name": "Argentina",
+      "country_name_zh": "阿根廷",
+      "calling_code": "54",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10,
+        11
+      ],
+      "mccs": [
+        "722"
+      ],
+      "mobile_prefixes": [
+        "9"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "600"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AS",
+      "country_name": "AS",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AT",
+      "country_name": "Austria",
+      "country_name_zh": "奥地利",
+      "calling_code": "43",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "mccs": [
+        "232"
+      ],
+      "mobile_prefixes": [
+        "650",
+        "660",
+        "664",
+        "670",
+        "676",
+        "677",
+        "678",
+        "680",
+        "681",
+        "688",
+        "690",
+        "699"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "901",
+        "930",
+        "931"
+      ],
+      "voip_prefixes": [
+        "780"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AU",
+      "country_name": "Australia",
+      "country_name_zh": "澳大利亚",
+      "calling_code": "61",
+      "idd_prefix": "0011",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "505"
+      ],
+      "mobile_prefixes": [
+        "4"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "7",
+        "8"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "190"
+      ],
+      "voip_prefixes": [
+        "550"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; mobile numbers start with 4 (local 04xx xxx xxx)."
+    },
+    {
+      "country_iso2": "AW",
+      "country_name": "AW",
+      "country_name_zh": "",
+      "calling_code": "297",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AX",
+      "country_name": "AX",
+      "country_name_zh": "",
+      "calling_code": "358",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "AZ",
+      "country_name": "AZ",
+      "country_name_zh": "",
+      "calling_code": "994",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BA",
+      "country_name": "BA",
+      "country_name_zh": "",
+      "calling_code": "387",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BB",
+      "country_name": "BB",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BD",
+      "country_name": "Bangladesh",
+      "country_name_zh": "孟加拉国",
+      "calling_code": "880",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "470"
+      ],
+      "mobile_prefixes": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [
+        "96"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BE",
+      "country_name": "Belgium",
+      "country_name_zh": "比利时",
+      "calling_code": "32",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "206"
+      ],
+      "mobile_prefixes": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "902",
+        "903",
+        "904",
+        "905",
+        "906",
+        "907",
+        "909"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Proximus",
+          "mcc": "206",
+          "mnc": "01",
+          "prefixes": [
+            "47"
+          ]
+        },
+        {
+          "carrier_name": "BASE",
+          "mcc": "206",
+          "mnc": "20",
+          "prefixes": [
+            "48"
+          ]
+        },
+        {
+          "carrier_name": "Orange Belgium",
+          "mcc": "206",
+          "mnc": "10",
+          "prefixes": [
+            "49"
+          ]
+        }
+      ],
+      "mnp_note": "Full MNP."
+    },
+    {
+      "country_iso2": "BF",
+      "country_name": "BF",
+      "country_name_zh": "",
+      "calling_code": "226",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BG",
+      "country_name": "BG",
+      "country_name_zh": "",
+      "calling_code": "359",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BH",
+      "country_name": "BH",
+      "country_name_zh": "",
+      "calling_code": "973",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BI",
+      "country_name": "BI",
+      "country_name_zh": "",
+      "calling_code": "257",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BJ",
+      "country_name": "BJ",
+      "country_name_zh": "",
+      "calling_code": "229",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BL",
+      "country_name": "BL",
+      "country_name_zh": "",
+      "calling_code": "590",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BM",
+      "country_name": "BM",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BN",
+      "country_name": "BN",
+      "country_name_zh": "",
+      "calling_code": "673",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BO",
+      "country_name": "BO",
+      "country_name_zh": "",
+      "calling_code": "591",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BQ",
+      "country_name": "BQ",
+      "country_name_zh": "",
+      "calling_code": "599",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BR",
+      "country_name": "Brazil",
+      "country_name_zh": "巴西",
+      "calling_code": "55",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10,
+        11
+      ],
+      "mccs": [
+        "724"
+      ],
+      "mobile_prefixes": [
+        "119",
+        "129",
+        "139",
+        "149",
+        "159",
+        "169",
+        "179",
+        "189",
+        "199",
+        "219",
+        "229",
+        "249",
+        "279",
+        "289",
+        "319",
+        "419",
+        "519",
+        "619",
+        "719",
+        "819",
+        "859",
+        "919"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": "2-digit DDD area code + 9xxxxxxxx for mobile (11 digits total)."
+    },
+    {
+      "country_iso2": "BS",
+      "country_name": "BS",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BT",
+      "country_name": "BT",
+      "country_name_zh": "",
+      "calling_code": "975",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BW",
+      "country_name": "BW",
+      "country_name_zh": "",
+      "calling_code": "267",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BY",
+      "country_name": "BY",
+      "country_name_zh": "",
+      "calling_code": "375",
+      "idd_prefix": "00",
+      "national_prefix": "8",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "BZ",
+      "country_name": "BZ",
+      "country_name_zh": "",
+      "calling_code": "501",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CA",
+      "country_name": "Canada",
+      "country_name_zh": "加拿大",
+      "calling_code": "1",
+      "idd_prefix": "011",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "302"
+      ],
+      "mobile_prefixes": [
+        "204",
+        "226",
+        "236",
+        "249",
+        "250",
+        "289",
+        "306",
+        "343",
+        "365",
+        "367",
+        "368",
+        "403",
+        "416",
+        "418",
+        "431",
+        "437",
+        "438",
+        "450",
+        "506",
+        "514",
+        "519",
+        "548",
+        "579",
+        "581",
+        "587",
+        "604",
+        "613",
+        "639",
+        "647",
+        "672",
+        "705",
+        "709",
+        "742",
+        "778",
+        "780",
+        "782",
+        "807",
+        "819",
+        "825",
+        "867",
+        "873",
+        "902",
+        "905"
+      ],
+      "fixed_prefixes": [
+        "204",
+        "226",
+        "236",
+        "249",
+        "250",
+        "289",
+        "306",
+        "343",
+        "365",
+        "403",
+        "416",
+        "418",
+        "437",
+        "438",
+        "450",
+        "506",
+        "514",
+        "519",
+        "587",
+        "604",
+        "613",
+        "647",
+        "705",
+        "709",
+        "778",
+        "780",
+        "807",
+        "819",
+        "867",
+        "902",
+        "905"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "833",
+        "844",
+        "855",
+        "866",
+        "877",
+        "888"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": "NANP geographic NPAs are shared across mobile and fixed with full LNP."
+    },
+    {
+      "country_iso2": "CC",
+      "country_name": "CC",
+      "country_name_zh": "",
+      "calling_code": "61",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CD",
+      "country_name": "CD",
+      "country_name_zh": "",
+      "calling_code": "243",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CF",
+      "country_name": "CF",
+      "country_name_zh": "",
+      "calling_code": "236",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CG",
+      "country_name": "CG",
+      "country_name_zh": "",
+      "calling_code": "242",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CH",
+      "country_name": "Switzerland",
+      "country_name_zh": "瑞士",
+      "calling_code": "41",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "228"
+      ],
+      "mobile_prefixes": [
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "901",
+        "906"
+      ],
+      "voip_prefixes": [
+        "58"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CI",
+      "country_name": "CI",
+      "country_name_zh": "",
+      "calling_code": "225",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CK",
+      "country_name": "CK",
+      "country_name_zh": "",
+      "calling_code": "682",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CL",
+      "country_name": "Chile",
+      "country_name_zh": "智利",
+      "calling_code": "56",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "730"
+      ],
+      "mobile_prefixes": [
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "700"
+      ],
+      "voip_prefixes": [
+        "44"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CM",
+      "country_name": "CM",
+      "country_name_zh": "",
+      "calling_code": "237",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CN",
+      "country_name": "China",
+      "country_name_zh": "中国",
+      "calling_code": "86",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10,
+        11
+      ],
+      "mccs": [
+        "460"
+      ],
+      "mobile_prefixes": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "fixed_prefixes": [
+        "10",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "27",
+        "28",
+        "29",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "400"
+      ],
+      "premium_rate_prefixes": [
+        "168"
+      ],
+      "voip_prefixes": [
+        "170",
+        "171",
+        "162",
+        "165",
+        "167"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "China Mobile",
+          "mcc": "460",
+          "mnc": "00",
+          "prefixes": [
+            "134",
+            "135",
+            "136",
+            "137",
+            "138",
+            "139",
+            "147",
+            "148",
+            "150",
+            "151",
+            "152",
+            "157",
+            "158",
+            "159",
+            "172",
+            "178",
+            "182",
+            "183",
+            "184",
+            "187",
+            "188",
+            "195",
+            "197",
+            "198"
+          ]
+        },
+        {
+          "carrier_name": "China Unicom",
+          "mcc": "460",
+          "mnc": "01",
+          "prefixes": [
+            "130",
+            "131",
+            "132",
+            "145",
+            "146",
+            "155",
+            "156",
+            "166",
+            "175",
+            "176",
+            "185",
+            "186",
+            "196"
+          ]
+        },
+        {
+          "carrier_name": "China Telecom",
+          "mcc": "460",
+          "mnc": "11",
+          "prefixes": [
+            "133",
+            "149",
+            "153",
+            "173",
+            "177",
+            "180",
+            "181",
+            "189",
+            "190",
+            "191",
+            "193",
+            "199"
+          ]
+        },
+        {
+          "carrier_name": "China Broadnet",
+          "mcc": "460",
+          "mnc": "15",
+          "prefixes": [
+            "192"
+          ]
+        }
+      ],
+      "mnp_note": "MNP enabled nationwide; prefixes indicate original carrier allocation."
+    },
+    {
+      "country_iso2": "CO",
+      "country_name": "Colombia",
+      "country_name_zh": "哥伦比亚",
+      "calling_code": "57",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "732"
+      ],
+      "mobile_prefixes": [
+        "3"
+      ],
+      "fixed_prefixes": [
+        "60"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CR",
+      "country_name": "CR",
+      "country_name_zh": "",
+      "calling_code": "506",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CU",
+      "country_name": "CU",
+      "country_name_zh": "",
+      "calling_code": "53",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CV",
+      "country_name": "CV",
+      "country_name_zh": "",
+      "calling_code": "238",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CW",
+      "country_name": "CW",
+      "country_name_zh": "",
+      "calling_code": "599",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CX",
+      "country_name": "CX",
+      "country_name_zh": "",
+      "calling_code": "61",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CY",
+      "country_name": "CY",
+      "country_name_zh": "",
+      "calling_code": "357",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "CZ",
+      "country_name": "Czech Republic",
+      "country_name_zh": "捷克",
+      "calling_code": "420",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "230"
+      ],
+      "mobile_prefixes": [
+        "601",
+        "602",
+        "603",
+        "604",
+        "605",
+        "606",
+        "607",
+        "608",
+        "70",
+        "72",
+        "73",
+        "77",
+        "79"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "90"
+      ],
+      "voip_prefixes": [
+        "910"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "DE",
+      "country_name": "Germany",
+      "country_name_zh": "德国",
+      "calling_code": "49",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10,
+        11
+      ],
+      "mccs": [
+        "262"
+      ],
+      "mobile_prefixes": [
+        "15",
+        "16",
+        "17"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "137",
+        "180"
+      ],
+      "voip_prefixes": [
+        "32"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Telekom Deutschland",
+          "mcc": "262",
+          "mnc": "01",
+          "prefixes": [
+            "151",
+            "160",
+            "170",
+            "171",
+            "175"
+          ]
+        },
+        {
+          "carrier_name": "Vodafone Germany",
+          "mcc": "262",
+          "mnc": "02",
+          "prefixes": [
+            "152",
+            "162",
+            "172",
+            "173",
+            "174"
+          ]
+        },
+        {
+          "carrier_name": "O2 Germany",
+          "mcc": "262",
+          "mnc": "07",
+          "prefixes": [
+            "157",
+            "159",
+            "163",
+            "176",
+            "177",
+            "178",
+            "179"
+          ]
+        },
+        {
+          "carrier_name": "1&1 Mobilfunk",
+          "mcc": "262",
+          "mnc": "23",
+          "prefixes": [
+            "1556"
+          ]
+        }
+      ],
+      "mnp_note": "Full MNP; prefixes indicate original BNetzA carrier allocations."
+    },
+    {
+      "country_iso2": "DJ",
+      "country_name": "DJ",
+      "country_name_zh": "",
+      "calling_code": "253",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "DK",
+      "country_name": "Denmark",
+      "country_name_zh": "丹麦",
+      "calling_code": "45",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "238"
+      ],
+      "mobile_prefixes": [
+        "2",
+        "30",
+        "31",
+        "40",
+        "41",
+        "42",
+        "50",
+        "51",
+        "52",
+        "53",
+        "60",
+        "61",
+        "71",
+        "81",
+        "91",
+        "92",
+        "93"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "80"
+      ],
+      "premium_rate_prefixes": [
+        "90"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "DM",
+      "country_name": "DM",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "DO",
+      "country_name": "DO",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "DZ",
+      "country_name": "DZ",
+      "country_name_zh": "",
+      "calling_code": "213",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "EC",
+      "country_name": "EC",
+      "country_name_zh": "",
+      "calling_code": "593",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "EE",
+      "country_name": "Estonia",
+      "country_name_zh": "爱沙尼亚",
+      "calling_code": "372",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7,
+        8
+      ],
+      "mccs": [
+        "248"
+      ],
+      "mobile_prefixes": [
+        "5",
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "EG",
+      "country_name": "Egypt",
+      "country_name_zh": "埃及",
+      "calling_code": "20",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "602"
+      ],
+      "mobile_prefixes": [
+        "10",
+        "11",
+        "12",
+        "15"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "EH",
+      "country_name": "EH",
+      "country_name_zh": "",
+      "calling_code": "212",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ER",
+      "country_name": "ER",
+      "country_name_zh": "",
+      "calling_code": "291",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ES",
+      "country_name": "Spain",
+      "country_name_zh": "西班牙",
+      "calling_code": "34",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "214"
+      ],
+      "mobile_prefixes": [
+        "6",
+        "71",
+        "72",
+        "73",
+        "74"
+      ],
+      "fixed_prefixes": [
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "900"
+      ],
+      "premium_rate_prefixes": [
+        "803",
+        "806",
+        "807",
+        "905"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; 9-digit closed numbering plan."
+    },
+    {
+      "country_iso2": "ET",
+      "country_name": "ET",
+      "country_name_zh": "",
+      "calling_code": "251",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FI",
+      "country_name": "Finland",
+      "country_name_zh": "芬兰",
+      "calling_code": "358",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9,
+        10
+      ],
+      "mccs": [
+        "244"
+      ],
+      "mobile_prefixes": [
+        "4",
+        "50"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "600",
+        "700"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FJ",
+      "country_name": "FJ",
+      "country_name_zh": "",
+      "calling_code": "679",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FK",
+      "country_name": "FK",
+      "country_name_zh": "",
+      "calling_code": "500",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FM",
+      "country_name": "FM",
+      "country_name_zh": "",
+      "calling_code": "691",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FO",
+      "country_name": "FO",
+      "country_name_zh": "",
+      "calling_code": "298",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "FR",
+      "country_name": "France",
+      "country_name_zh": "法国",
+      "calling_code": "33",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "208"
+      ],
+      "mobile_prefixes": [
+        "6",
+        "7"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "805"
+      ],
+      "premium_rate_prefixes": [
+        "89"
+      ],
+      "voip_prefixes": [
+        "9"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; 9-digit NSN (06/07 mobile)."
+    },
+    {
+      "country_iso2": "GA",
+      "country_name": "GA",
+      "country_name_zh": "",
+      "calling_code": "241",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GB",
+      "country_name": "United Kingdom",
+      "country_name_zh": "英国",
+      "calling_code": "44",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "234",
+        "235"
+      ],
+      "mobile_prefixes": [
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "7624",
+        "77",
+        "78",
+        "79"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "808"
+      ],
+      "premium_rate_prefixes": [
+        "84",
+        "87",
+        "90",
+        "91",
+        "98"
+      ],
+      "voip_prefixes": [
+        "55",
+        "56"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "EE",
+          "mcc": "234",
+          "mnc": "30",
+          "prefixes": [
+            "74",
+            "75",
+            "77",
+            "78",
+            "79"
+          ]
+        },
+        {
+          "carrier_name": "O2 UK",
+          "mcc": "234",
+          "mnc": "10",
+          "prefixes": [
+            "71",
+            "75",
+            "77",
+            "78"
+          ]
+        },
+        {
+          "carrier_name": "Vodafone UK",
+          "mcc": "234",
+          "mnc": "15",
+          "prefixes": [
+            "73",
+            "74",
+            "77",
+            "78",
+            "79"
+          ]
+        },
+        {
+          "carrier_name": "Three UK",
+          "mcc": "234",
+          "mnc": "20",
+          "prefixes": [
+            "73",
+            "74",
+            "75",
+            "77",
+            "78"
+          ]
+        }
+      ],
+      "mnp_note": "UK supports full MNP; ranges show original Ofcom allocations."
+    },
+    {
+      "country_iso2": "GD",
+      "country_name": "GD",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GE",
+      "country_name": "GE",
+      "country_name_zh": "",
+      "calling_code": "995",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GF",
+      "country_name": "GF",
+      "country_name_zh": "",
+      "calling_code": "594",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GG",
+      "country_name": "GG",
+      "country_name_zh": "",
+      "calling_code": "44",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GH",
+      "country_name": "GH",
+      "country_name_zh": "",
+      "calling_code": "233",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GI",
+      "country_name": "GI",
+      "country_name_zh": "",
+      "calling_code": "350",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GL",
+      "country_name": "GL",
+      "country_name_zh": "",
+      "calling_code": "299",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GM",
+      "country_name": "GM",
+      "country_name_zh": "",
+      "calling_code": "220",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GN",
+      "country_name": "GN",
+      "country_name_zh": "",
+      "calling_code": "224",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GP",
+      "country_name": "GP",
+      "country_name_zh": "",
+      "calling_code": "590",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GQ",
+      "country_name": "GQ",
+      "country_name_zh": "",
+      "calling_code": "240",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GR",
+      "country_name": "Greece",
+      "country_name_zh": "希腊",
+      "calling_code": "30",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "202"
+      ],
+      "mobile_prefixes": [
+        "69"
+      ],
+      "fixed_prefixes": [
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "90"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GT",
+      "country_name": "GT",
+      "country_name_zh": "",
+      "calling_code": "502",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GU",
+      "country_name": "GU",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GW",
+      "country_name": "GW",
+      "country_name_zh": "",
+      "calling_code": "245",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "GY",
+      "country_name": "GY",
+      "country_name_zh": "",
+      "calling_code": "592",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "HK",
+      "country_name": "Hong Kong",
+      "country_name_zh": "中国香港",
+      "calling_code": "852",
+      "idd_prefix": "001",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "454"
+      ],
+      "mobile_prefixes": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "84",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [
+        "3"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP in Hong Kong; 8-digit numbering plan."
+    },
+    {
+      "country_iso2": "HN",
+      "country_name": "HN",
+      "country_name_zh": "",
+      "calling_code": "504",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "HR",
+      "country_name": "HR",
+      "country_name_zh": "",
+      "calling_code": "385",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "HT",
+      "country_name": "HT",
+      "country_name_zh": "",
+      "calling_code": "509",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "HU",
+      "country_name": "Hungary",
+      "country_name_zh": "匈牙利",
+      "calling_code": "36",
+      "idd_prefix": "00",
+      "national_prefix": "06",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "216"
+      ],
+      "mobile_prefixes": [
+        "20",
+        "30",
+        "31",
+        "50",
+        "70"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "80"
+      ],
+      "premium_rate_prefixes": [
+        "90",
+        "91"
+      ],
+      "voip_prefixes": [
+        "21"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ID",
+      "country_name": "Indonesia",
+      "country_name_zh": "印度尼西亚",
+      "calling_code": "62",
+      "idd_prefix": "001",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "mccs": [
+        "510"
+      ],
+      "mobile_prefixes": [
+        "8"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "809"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Telkomsel",
+          "mcc": "510",
+          "mnc": "10",
+          "prefixes": [
+            "811",
+            "812",
+            "813",
+            "821",
+            "822",
+            "823",
+            "851",
+            "852",
+            "853"
+          ]
+        },
+        {
+          "carrier_name": "Indosat Ooredoo Hutchison",
+          "mcc": "510",
+          "mnc": "01",
+          "prefixes": [
+            "814",
+            "815",
+            "816",
+            "855",
+            "856",
+            "857",
+            "858"
+          ]
+        },
+        {
+          "carrier_name": "XL Axiata",
+          "mcc": "510",
+          "mnc": "11",
+          "prefixes": [
+            "817",
+            "818",
+            "819",
+            "859",
+            "877",
+            "878"
+          ]
+        },
+        {
+          "carrier_name": "Tri Indonesia",
+          "mcc": "510",
+          "mnc": "89",
+          "prefixes": [
+            "895",
+            "896",
+            "897",
+            "898",
+            "899"
+          ]
+        }
+      ],
+      "mnp_note": "Carrier prefixes strongly correlate with operator in Indonesia."
+    },
+    {
+      "country_iso2": "IE",
+      "country_name": "Ireland",
+      "country_name_zh": "爱尔兰",
+      "calling_code": "353",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "272"
+      ],
+      "mobile_prefixes": [
+        "83",
+        "85",
+        "86",
+        "87",
+        "89"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "6",
+        "7",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "151",
+        "152",
+        "153",
+        "154",
+        "155",
+        "156",
+        "157",
+        "158",
+        "159"
+      ],
+      "voip_prefixes": [
+        "76"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IL",
+      "country_name": "Israel",
+      "country_name_zh": "以色列",
+      "calling_code": "972",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "425"
+      ],
+      "mobile_prefixes": [
+        "5"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [
+        "7"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IM",
+      "country_name": "IM",
+      "country_name_zh": "",
+      "calling_code": "44",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IN",
+      "country_name": "India",
+      "country_name_zh": "印度",
+      "calling_code": "91",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "404",
+        "405"
+      ],
+      "mobile_prefixes": [
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; 10-digit mobile numbers start with 6-9."
+    },
+    {
+      "country_iso2": "IO",
+      "country_name": "IO",
+      "country_name_zh": "",
+      "calling_code": "246",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IQ",
+      "country_name": "IQ",
+      "country_name_zh": "",
+      "calling_code": "964",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IR",
+      "country_name": "IR",
+      "country_name_zh": "",
+      "calling_code": "98",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IS",
+      "country_name": "IS",
+      "country_name_zh": "",
+      "calling_code": "354",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "IT",
+      "country_name": "Italy",
+      "country_name_zh": "意大利",
+      "calling_code": "39",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "222"
+      ],
+      "mobile_prefixes": [
+        "3"
+      ],
+      "fixed_prefixes": [
+        "0"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "803"
+      ],
+      "premium_rate_prefixes": [
+        "89"
+      ],
+      "voip_prefixes": [
+        "55"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "TIM",
+          "mcc": "222",
+          "mnc": "01",
+          "prefixes": [
+            "330",
+            "331",
+            "333",
+            "334",
+            "335",
+            "336",
+            "337",
+            "338",
+            "339",
+            "360",
+            "366",
+            "368"
+          ]
+        },
+        {
+          "carrier_name": "Vodafone Italy",
+          "mcc": "222",
+          "mnc": "10",
+          "prefixes": [
+            "340",
+            "342",
+            "345",
+            "346",
+            "347",
+            "348",
+            "349"
+          ]
+        },
+        {
+          "carrier_name": "WindTre",
+          "mcc": "222",
+          "mnc": "88",
+          "prefixes": [
+            "320",
+            "324",
+            "327",
+            "328",
+            "329",
+            "380",
+            "388",
+            "389",
+            "391",
+            "392",
+            "393"
+          ]
+        },
+        {
+          "carrier_name": "Iliad Italy",
+          "mcc": "222",
+          "mnc": "50",
+          "prefixes": [
+            "351"
+          ]
+        }
+      ],
+      "mnp_note": "Italy retains leading 0 on fixed-line numbers in E.164; mobile starts with 3."
+    },
+    {
+      "country_iso2": "JE",
+      "country_name": "JE",
+      "country_name_zh": "",
+      "calling_code": "44",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "JM",
+      "country_name": "JM",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "JO",
+      "country_name": "JO",
+      "country_name_zh": "",
+      "calling_code": "962",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "JP",
+      "country_name": "Japan",
+      "country_name_zh": "日本",
+      "calling_code": "81",
+      "idd_prefix": "010",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "440",
+        "441"
+      ],
+      "mobile_prefixes": [
+        "70",
+        "80",
+        "90"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "120",
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "990"
+      ],
+      "voip_prefixes": [
+        "50"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; mobile numbers are 10-digit NSN starting with 70/80/90."
+    },
+    {
+      "country_iso2": "KE",
+      "country_name": "Kenya",
+      "country_name_zh": "肯尼亚",
+      "calling_code": "254",
+      "idd_prefix": "000",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "639"
+      ],
+      "mobile_prefixes": [
+        "1",
+        "7"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "4",
+        "5",
+        "6"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KG",
+      "country_name": "KG",
+      "country_name_zh": "",
+      "calling_code": "996",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KH",
+      "country_name": "Cambodia",
+      "country_name_zh": "柬埔寨",
+      "calling_code": "855",
+      "idd_prefix": "001",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "456"
+      ],
+      "mobile_prefixes": [
+        "1",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KI",
+      "country_name": "KI",
+      "country_name_zh": "",
+      "calling_code": "686",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KM",
+      "country_name": "KM",
+      "country_name_zh": "",
+      "calling_code": "269",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KN",
+      "country_name": "KN",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KP",
+      "country_name": "KP",
+      "country_name_zh": "",
+      "calling_code": "850",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KR",
+      "country_name": "South Korea",
+      "country_name_zh": "韩国",
+      "calling_code": "82",
+      "idd_prefix": "001",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "450"
+      ],
+      "mobile_prefixes": [
+        "10",
+        "11",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "toll_free_prefixes": [
+        "80"
+      ],
+      "premium_rate_prefixes": [
+        "60"
+      ],
+      "voip_prefixes": [
+        "70"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; unified 010 mobile prefix."
+    },
+    {
+      "country_iso2": "KW",
+      "country_name": "Kuwait",
+      "country_name_zh": "科威特",
+      "calling_code": "965",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "419"
+      ],
+      "mobile_prefixes": [
+        "5",
+        "6",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "18"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KY",
+      "country_name": "KY",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "KZ",
+      "country_name": "KZ",
+      "country_name_zh": "",
+      "calling_code": "7",
+      "idd_prefix": "00",
+      "national_prefix": "8",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LA",
+      "country_name": "LA",
+      "country_name_zh": "",
+      "calling_code": "856",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LB",
+      "country_name": "LB",
+      "country_name_zh": "",
+      "calling_code": "961",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LC",
+      "country_name": "LC",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LI",
+      "country_name": "LI",
+      "country_name_zh": "",
+      "calling_code": "423",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LK",
+      "country_name": "LK",
+      "country_name_zh": "",
+      "calling_code": "94",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LR",
+      "country_name": "LR",
+      "country_name_zh": "",
+      "calling_code": "231",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LS",
+      "country_name": "LS",
+      "country_name_zh": "",
+      "calling_code": "266",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LT",
+      "country_name": "LT",
+      "country_name_zh": "",
+      "calling_code": "370",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LU",
+      "country_name": "Luxembourg",
+      "country_name_zh": "卢森堡",
+      "calling_code": "352",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "270"
+      ],
+      "mobile_prefixes": [
+        "621",
+        "628",
+        "661",
+        "668",
+        "671",
+        "691",
+        "698"
+      ],
+      "fixed_prefixes": [
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "901"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LV",
+      "country_name": "LV",
+      "country_name_zh": "",
+      "calling_code": "371",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "LY",
+      "country_name": "LY",
+      "country_name_zh": "",
+      "calling_code": "218",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MA",
+      "country_name": "MA",
+      "country_name_zh": "",
+      "calling_code": "212",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MC",
+      "country_name": "MC",
+      "country_name_zh": "",
+      "calling_code": "377",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MD",
+      "country_name": "MD",
+      "country_name_zh": "",
+      "calling_code": "373",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ME",
+      "country_name": "ME",
+      "country_name_zh": "",
+      "calling_code": "382",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MF",
+      "country_name": "MF",
+      "country_name_zh": "",
+      "calling_code": "590",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MG",
+      "country_name": "MG",
+      "country_name_zh": "",
+      "calling_code": "261",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MH",
+      "country_name": "MH",
+      "country_name_zh": "",
+      "calling_code": "692",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MK",
+      "country_name": "MK",
+      "country_name_zh": "",
+      "calling_code": "389",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ML",
+      "country_name": "ML",
+      "country_name_zh": "",
+      "calling_code": "223",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MM",
+      "country_name": "MM",
+      "country_name_zh": "",
+      "calling_code": "95",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MN",
+      "country_name": "MN",
+      "country_name_zh": "",
+      "calling_code": "976",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MO",
+      "country_name": "Macau",
+      "country_name_zh": "中国澳门",
+      "calling_code": "853",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "455"
+      ],
+      "mobile_prefixes": [
+        "6"
+      ],
+      "fixed_prefixes": [
+        "28",
+        "8"
+      ],
+      "toll_free_prefixes": [
+        "0800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MP",
+      "country_name": "MP",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MQ",
+      "country_name": "MQ",
+      "country_name_zh": "",
+      "calling_code": "596",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MR",
+      "country_name": "MR",
+      "country_name_zh": "",
+      "calling_code": "222",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MS",
+      "country_name": "MS",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MT",
+      "country_name": "MT",
+      "country_name_zh": "",
+      "calling_code": "356",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MU",
+      "country_name": "MU",
+      "country_name_zh": "",
+      "calling_code": "230",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MV",
+      "country_name": "MV",
+      "country_name_zh": "",
+      "calling_code": "960",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MW",
+      "country_name": "MW",
+      "country_name_zh": "",
+      "calling_code": "265",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "MX",
+      "country_name": "Mexico",
+      "country_name_zh": "墨西哥",
+      "calling_code": "52",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "334"
+      ],
+      "mobile_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": "Unified 10-digit numbering plan since 2019; mobile/fixed share geographic prefixes."
+    },
+    {
+      "country_iso2": "MY",
+      "country_name": "Malaysia",
+      "country_name_zh": "马来西亚",
+      "calling_code": "60",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9,
+        10
+      ],
+      "mccs": [
+        "502"
+      ],
+      "mobile_prefixes": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "16",
+        "17",
+        "18",
+        "19"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1600"
+      ],
+      "voip_prefixes": [
+        "154"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Maxis",
+          "mcc": "502",
+          "mnc": "12",
+          "prefixes": [
+            "12",
+            "142",
+            "17"
+          ]
+        },
+        {
+          "carrier_name": "CelcomDigi (Celcom)",
+          "mcc": "502",
+          "mnc": "13",
+          "prefixes": [
+            "13",
+            "19",
+            "148"
+          ]
+        },
+        {
+          "carrier_name": "CelcomDigi (Digi)",
+          "mcc": "502",
+          "mnc": "16",
+          "prefixes": [
+            "10",
+            "143",
+            "146",
+            "16"
+          ]
+        },
+        {
+          "carrier_name": "U Mobile",
+          "mcc": "502",
+          "mnc": "18",
+          "prefixes": [
+            "18"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active in Malaysia."
+    },
+    {
+      "country_iso2": "MZ",
+      "country_name": "MZ",
+      "country_name_zh": "",
+      "calling_code": "258",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NA",
+      "country_name": "NA",
+      "country_name_zh": "",
+      "calling_code": "264",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NC",
+      "country_name": "NC",
+      "country_name_zh": "",
+      "calling_code": "687",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NE",
+      "country_name": "NE",
+      "country_name_zh": "",
+      "calling_code": "227",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NF",
+      "country_name": "NF",
+      "country_name_zh": "",
+      "calling_code": "672",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NG",
+      "country_name": "Nigeria",
+      "country_name_zh": "尼日利亚",
+      "calling_code": "234",
+      "idd_prefix": "009",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "621"
+      ],
+      "mobile_prefixes": [
+        "70",
+        "80",
+        "81",
+        "90",
+        "91"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NI",
+      "country_name": "NI",
+      "country_name_zh": "",
+      "calling_code": "505",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NL",
+      "country_name": "Netherlands",
+      "country_name_zh": "荷兰",
+      "calling_code": "31",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "204"
+      ],
+      "mobile_prefixes": [
+        "6"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "906",
+        "909"
+      ],
+      "voip_prefixes": [
+        "85",
+        "87",
+        "88"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; mobile starts with 6 (local 06)."
+    },
+    {
+      "country_iso2": "NO",
+      "country_name": "Norway",
+      "country_name_zh": "挪威",
+      "calling_code": "47",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "242"
+      ],
+      "mobile_prefixes": [
+        "4",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "820",
+        "829"
+      ],
+      "voip_prefixes": [
+        "85"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NP",
+      "country_name": "NP",
+      "country_name_zh": "",
+      "calling_code": "977",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NR",
+      "country_name": "NR",
+      "country_name_zh": "",
+      "calling_code": "674",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NU",
+      "country_name": "NU",
+      "country_name_zh": "",
+      "calling_code": "683",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        4
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "NZ",
+      "country_name": "New Zealand",
+      "country_name_zh": "新西兰",
+      "calling_code": "64",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9,
+        10
+      ],
+      "mccs": [
+        "530"
+      ],
+      "mobile_prefixes": [
+        "20",
+        "21",
+        "22",
+        "27",
+        "28",
+        "29"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "One NZ (Vodafone)",
+          "mcc": "530",
+          "mnc": "01",
+          "prefixes": [
+            "21"
+          ]
+        },
+        {
+          "carrier_name": "Spark NZ",
+          "mcc": "530",
+          "mnc": "05",
+          "prefixes": [
+            "27"
+          ]
+        },
+        {
+          "carrier_name": "2degrees",
+          "mcc": "530",
+          "mnc": "24",
+          "prefixes": [
+            "22"
+          ]
+        }
+      ],
+      "mnp_note": "Full MNP."
+    },
+    {
+      "country_iso2": "OM",
+      "country_name": "OM",
+      "country_name_zh": "",
+      "calling_code": "968",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PA",
+      "country_name": "PA",
+      "country_name_zh": "",
+      "calling_code": "507",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PE",
+      "country_name": "PE",
+      "country_name_zh": "",
+      "calling_code": "51",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PF",
+      "country_name": "PF",
+      "country_name_zh": "",
+      "calling_code": "689",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PG",
+      "country_name": "PG",
+      "country_name_zh": "",
+      "calling_code": "675",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PH",
+      "country_name": "Philippines",
+      "country_name_zh": "菲律宾",
+      "calling_code": "63",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "515"
+      ],
+      "mobile_prefixes": [
+        "9",
+        "817",
+        "895",
+        "896",
+        "897",
+        "898"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Smart Communications",
+          "mcc": "515",
+          "mnc": "03",
+          "prefixes": [
+            "907",
+            "908",
+            "909",
+            "910",
+            "912",
+            "918",
+            "919",
+            "920",
+            "921",
+            "928",
+            "929",
+            "930",
+            "938",
+            "939",
+            "946",
+            "947",
+            "948",
+            "949",
+            "950",
+            "951",
+            "961",
+            "963",
+            "968",
+            "969",
+            "970",
+            "981",
+            "989",
+            "998",
+            "999"
+          ]
+        },
+        {
+          "carrier_name": "Globe Telecom",
+          "mcc": "515",
+          "mnc": "02",
+          "prefixes": [
+            "817",
+            "904",
+            "905",
+            "906",
+            "915",
+            "916",
+            "917",
+            "926",
+            "927",
+            "935",
+            "936",
+            "937",
+            "945",
+            "953",
+            "954",
+            "955",
+            "956",
+            "965",
+            "966",
+            "967",
+            "975",
+            "976",
+            "977",
+            "978",
+            "979",
+            "995",
+            "996",
+            "997"
+          ]
+        },
+        {
+          "carrier_name": "DITO Telecommunity",
+          "mcc": "515",
+          "mnc": "66",
+          "prefixes": [
+            "895",
+            "896",
+            "897",
+            "898",
+            "991",
+            "992",
+            "993",
+            "994"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active in Philippines since 2021; prefixes reflect original NTC blocks."
+    },
+    {
+      "country_iso2": "PK",
+      "country_name": "Pakistan",
+      "country_name_zh": "巴基斯坦",
+      "calling_code": "92",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "410"
+      ],
+      "mobile_prefixes": [
+        "3"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PL",
+      "country_name": "Poland",
+      "country_name_zh": "波兰",
+      "calling_code": "48",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "260"
+      ],
+      "mobile_prefixes": [
+        "45",
+        "50",
+        "51",
+        "53",
+        "57",
+        "60",
+        "66",
+        "69",
+        "72",
+        "73",
+        "78",
+        "79",
+        "88"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "70"
+      ],
+      "voip_prefixes": [
+        "39"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "Full MNP; 9-digit closed numbering plan."
+    },
+    {
+      "country_iso2": "PM",
+      "country_name": "PM",
+      "country_name_zh": "",
+      "calling_code": "508",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PR",
+      "country_name": "PR",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PS",
+      "country_name": "PS",
+      "country_name_zh": "",
+      "calling_code": "970",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PT",
+      "country_name": "Portugal",
+      "country_name_zh": "葡萄牙",
+      "calling_code": "351",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "268"
+      ],
+      "mobile_prefixes": [
+        "91",
+        "92",
+        "93",
+        "96"
+      ],
+      "fixed_prefixes": [
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "760",
+        "761",
+        "762"
+      ],
+      "voip_prefixes": [
+        "30"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PW",
+      "country_name": "PW",
+      "country_name_zh": "",
+      "calling_code": "680",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "PY",
+      "country_name": "PY",
+      "country_name_zh": "",
+      "calling_code": "595",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "QA",
+      "country_name": "Qatar",
+      "country_name_zh": "卡塔尔",
+      "calling_code": "974",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "427"
+      ],
+      "mobile_prefixes": [
+        "3",
+        "5",
+        "6",
+        "7"
+      ],
+      "fixed_prefixes": [
+        "4"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "RE",
+      "country_name": "RE",
+      "country_name_zh": "",
+      "calling_code": "262",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "RO",
+      "country_name": "Romania",
+      "country_name_zh": "罗马尼亚",
+      "calling_code": "40",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "226"
+      ],
+      "mobile_prefixes": [
+        "7"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "90"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "RS",
+      "country_name": "RS",
+      "country_name_zh": "",
+      "calling_code": "381",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "RU",
+      "country_name": "Russia",
+      "country_name_zh": "俄罗斯",
+      "calling_code": "7",
+      "idd_prefix": "810",
+      "national_prefix": "8",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "250"
+      ],
+      "mobile_prefixes": [
+        "9"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "8"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "809"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "RW",
+      "country_name": "RW",
+      "country_name_zh": "",
+      "calling_code": "250",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SA",
+      "country_name": "Saudi Arabia",
+      "country_name_zh": "沙特阿拉伯",
+      "calling_code": "966",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "420"
+      ],
+      "mobile_prefixes": [
+        "50",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59"
+      ],
+      "fixed_prefixes": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "16",
+        "17"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "700"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "stc",
+          "mcc": "420",
+          "mnc": "01",
+          "prefixes": [
+            "50",
+            "53",
+            "55"
+          ]
+        },
+        {
+          "carrier_name": "Mobily",
+          "mcc": "420",
+          "mnc": "03",
+          "prefixes": [
+            "54",
+            "56"
+          ]
+        },
+        {
+          "carrier_name": "Zain Saudi Arabia",
+          "mcc": "420",
+          "mnc": "04",
+          "prefixes": [
+            "58",
+            "59"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active."
+    },
+    {
+      "country_iso2": "SB",
+      "country_name": "SB",
+      "country_name_zh": "",
+      "calling_code": "677",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SC",
+      "country_name": "SC",
+      "country_name_zh": "",
+      "calling_code": "248",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SD",
+      "country_name": "SD",
+      "country_name_zh": "",
+      "calling_code": "249",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SE",
+      "country_name": "Sweden",
+      "country_name_zh": "瑞典",
+      "calling_code": "46",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "240"
+      ],
+      "mobile_prefixes": [
+        "70",
+        "72",
+        "73",
+        "76",
+        "79"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "20"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "939",
+        "944"
+      ],
+      "voip_prefixes": [
+        "10"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SG",
+      "country_name": "Singapore",
+      "country_name_zh": "新加坡",
+      "calling_code": "65",
+      "idd_prefix": "001",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [
+        "525"
+      ],
+      "mobile_prefixes": [
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "6"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [
+        "3"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Singtel",
+          "mcc": "525",
+          "mnc": "01",
+          "prefixes": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "90",
+            "91",
+            "92",
+            "93",
+            "96",
+            "97",
+            "98"
+          ]
+        },
+        {
+          "carrier_name": "StarHub",
+          "mcc": "525",
+          "mnc": "05",
+          "prefixes": [
+            "81",
+            "82",
+            "83",
+            "86",
+            "87",
+            "88",
+            "96",
+            "97",
+            "98"
+          ]
+        },
+        {
+          "carrier_name": "M1",
+          "mcc": "525",
+          "mnc": "03",
+          "prefixes": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "90",
+            "91",
+            "96",
+            "97"
+          ]
+        },
+        {
+          "carrier_name": "SIMBA Telecom",
+          "mcc": "525",
+          "mnc": "10",
+          "prefixes": [
+            "80",
+            "89"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active; 8-digit national numbers with no trunk prefix."
+    },
+    {
+      "country_iso2": "SH",
+      "country_name": "SH",
+      "country_name_zh": "",
+      "calling_code": "290",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SI",
+      "country_name": "SI",
+      "country_name_zh": "",
+      "calling_code": "386",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SJ",
+      "country_name": "SJ",
+      "country_name_zh": "",
+      "calling_code": "47",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SK",
+      "country_name": "Slovakia",
+      "country_name_zh": "斯洛伐克",
+      "calling_code": "421",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "231"
+      ],
+      "mobile_prefixes": [
+        "90",
+        "91",
+        "94",
+        "95"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "97",
+        "98"
+      ],
+      "voip_prefixes": [
+        "65",
+        "69"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SL",
+      "country_name": "SL",
+      "country_name_zh": "",
+      "calling_code": "232",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SM",
+      "country_name": "SM",
+      "country_name_zh": "",
+      "calling_code": "378",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SN",
+      "country_name": "SN",
+      "country_name_zh": "",
+      "calling_code": "221",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SO",
+      "country_name": "SO",
+      "country_name_zh": "",
+      "calling_code": "252",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SR",
+      "country_name": "SR",
+      "country_name_zh": "",
+      "calling_code": "597",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SS",
+      "country_name": "SS",
+      "country_name_zh": "",
+      "calling_code": "211",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ST",
+      "country_name": "ST",
+      "country_name_zh": "",
+      "calling_code": "239",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SV",
+      "country_name": "SV",
+      "country_name_zh": "",
+      "calling_code": "503",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SX",
+      "country_name": "SX",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SY",
+      "country_name": "SY",
+      "country_name_zh": "",
+      "calling_code": "963",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "SZ",
+      "country_name": "SZ",
+      "country_name_zh": "",
+      "calling_code": "268",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TA",
+      "country_name": "TA",
+      "country_name_zh": "",
+      "calling_code": "290",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        4
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TC",
+      "country_name": "TC",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TD",
+      "country_name": "TD",
+      "country_name_zh": "",
+      "calling_code": "235",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TG",
+      "country_name": "TG",
+      "country_name_zh": "",
+      "calling_code": "228",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TH",
+      "country_name": "Thailand",
+      "country_name_zh": "泰国",
+      "calling_code": "66",
+      "idd_prefix": "001",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "520"
+      ],
+      "mobile_prefixes": [
+        "6",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [
+        "60"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "AIS",
+          "mcc": "520",
+          "mnc": "03",
+          "prefixes": [
+            "61",
+            "62",
+            "63",
+            "65",
+            "80",
+            "81",
+            "82",
+            "84",
+            "87",
+            "89",
+            "92",
+            "93",
+            "98"
+          ]
+        },
+        {
+          "carrier_name": "TrueMove H",
+          "mcc": "520",
+          "mnc": "04",
+          "prefixes": [
+            "64",
+            "83",
+            "86",
+            "88",
+            "90",
+            "91",
+            "95",
+            "96",
+            "97"
+          ]
+        },
+        {
+          "carrier_name": "dtac",
+          "mcc": "520",
+          "mnc": "05",
+          "prefixes": [
+            "66",
+            "80",
+            "81",
+            "85",
+            "89",
+            "94",
+            "99"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active; prefixes reflect NBTC initial blocks."
+    },
+    {
+      "country_iso2": "TJ",
+      "country_name": "TJ",
+      "country_name_zh": "",
+      "calling_code": "992",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TK",
+      "country_name": "TK",
+      "country_name_zh": "",
+      "calling_code": "690",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        4
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TL",
+      "country_name": "TL",
+      "country_name_zh": "",
+      "calling_code": "670",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TM",
+      "country_name": "TM",
+      "country_name_zh": "",
+      "calling_code": "993",
+      "idd_prefix": "00",
+      "national_prefix": "8",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TN",
+      "country_name": "TN",
+      "country_name_zh": "",
+      "calling_code": "216",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TO",
+      "country_name": "TO",
+      "country_name_zh": "",
+      "calling_code": "676",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TR",
+      "country_name": "Turkey",
+      "country_name_zh": "土耳其",
+      "calling_code": "90",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "286"
+      ],
+      "mobile_prefixes": [
+        "5"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [
+        "850"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TT",
+      "country_name": "TT",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TV",
+      "country_name": "TV",
+      "country_name_zh": "",
+      "calling_code": "688",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "TW",
+      "country_name": "Taiwan",
+      "country_name_zh": "中国台湾",
+      "calling_code": "886",
+      "idd_prefix": "002",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8,
+        9
+      ],
+      "mccs": [
+        "466"
+      ],
+      "mobile_prefixes": [
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "204"
+      ],
+      "voip_prefixes": [
+        "70"
+      ],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Chunghwa Telecom",
+          "mcc": "466",
+          "mnc": "92",
+          "prefixes": [
+            "910",
+            "911",
+            "912",
+            "919",
+            "921",
+            "928",
+            "932",
+            "933",
+            "934",
+            "937",
+            "963",
+            "972",
+            "975",
+            "978",
+            "988"
+          ]
+        },
+        {
+          "carrier_name": "Taiwan Mobile",
+          "mcc": "466",
+          "mnc": "97",
+          "prefixes": [
+            "914",
+            "918",
+            "920",
+            "922",
+            "935",
+            "939",
+            "952",
+            "953",
+            "958",
+            "961",
+            "970",
+            "987"
+          ]
+        },
+        {
+          "carrier_name": "Far EasTone",
+          "mcc": "466",
+          "mnc": "01",
+          "prefixes": [
+            "916",
+            "917",
+            "926",
+            "930",
+            "931",
+            "936",
+            "954",
+            "955",
+            "976",
+            "989"
+          ]
+        }
+      ],
+      "mnp_note": "Full MNP in Taiwan; mobile numbers are 9 digits starting with 9 (local 09xx)."
+    },
+    {
+      "country_iso2": "TZ",
+      "country_name": "TZ",
+      "country_name_zh": "",
+      "calling_code": "255",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "UA",
+      "country_name": "Ukraine",
+      "country_name_zh": "乌克兰",
+      "calling_code": "380",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "255"
+      ],
+      "mobile_prefixes": [
+        "50",
+        "63",
+        "66",
+        "67",
+        "68",
+        "73",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99"
+      ],
+      "fixed_prefixes": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "900"
+      ],
+      "voip_prefixes": [
+        "89"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "UG",
+      "country_name": "UG",
+      "country_name_zh": "",
+      "calling_code": "256",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "US",
+      "country_name": "United States",
+      "country_name_zh": "美国",
+      "calling_code": "1",
+      "idd_prefix": "011",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [
+        "310",
+        "311",
+        "312",
+        "313"
+      ],
+      "mobile_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "toll_free_prefixes": [
+        "800",
+        "833",
+        "844",
+        "855",
+        "866",
+        "877",
+        "888"
+      ],
+      "premium_rate_prefixes": [
+        "900",
+        "976"
+      ],
+      "voip_prefixes": [
+        "500",
+        "521",
+        "522",
+        "533",
+        "544",
+        "566",
+        "577",
+        "588"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": "NANP shares geographic NPA prefixes across mobile, fixed, and VoIP with full LNP."
+    },
+    {
+      "country_iso2": "UY",
+      "country_name": "UY",
+      "country_name_zh": "",
+      "calling_code": "598",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "UZ",
+      "country_name": "UZ",
+      "country_name_zh": "",
+      "calling_code": "998",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VA",
+      "country_name": "VA",
+      "country_name_zh": "",
+      "calling_code": "39",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VC",
+      "country_name": "VC",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VE",
+      "country_name": "VE",
+      "country_name_zh": "",
+      "calling_code": "58",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VG",
+      "country_name": "VG",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VI",
+      "country_name": "VI",
+      "country_name_zh": "",
+      "calling_code": "1",
+      "idd_prefix": "00",
+      "national_prefix": "1",
+      "nsn_lengths": [
+        10
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "VN",
+      "country_name": "Vietnam",
+      "country_name_zh": "越南",
+      "calling_code": "84",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9,
+        10
+      ],
+      "mccs": [
+        "452"
+      ],
+      "mobile_prefixes": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "fixed_prefixes": [
+        "2"
+      ],
+      "toll_free_prefixes": [
+        "1800"
+      ],
+      "premium_rate_prefixes": [
+        "1900"
+      ],
+      "voip_prefixes": [],
+      "carrier_prefixes": [
+        {
+          "carrier_name": "Viettel",
+          "mcc": "452",
+          "mnc": "04",
+          "prefixes": [
+            "32",
+            "33",
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39",
+            "86",
+            "96",
+            "97",
+            "98"
+          ]
+        },
+        {
+          "carrier_name": "MobiFone",
+          "mcc": "452",
+          "mnc": "01",
+          "prefixes": [
+            "70",
+            "76",
+            "77",
+            "78",
+            "79",
+            "89",
+            "90",
+            "93"
+          ]
+        },
+        {
+          "carrier_name": "VinaPhone",
+          "mcc": "452",
+          "mnc": "02",
+          "prefixes": [
+            "81",
+            "82",
+            "83",
+            "84",
+            "85",
+            "88",
+            "91",
+            "94"
+          ]
+        }
+      ],
+      "mnp_note": "MNP active; prefixes reflect post-2018 10-digit numbering plan."
+    },
+    {
+      "country_iso2": "VU",
+      "country_name": "VU",
+      "country_name_zh": "",
+      "calling_code": "678",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "WF",
+      "country_name": "WF",
+      "country_name_zh": "",
+      "calling_code": "681",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        6
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "WS",
+      "country_name": "WS",
+      "country_name_zh": "",
+      "calling_code": "685",
+      "idd_prefix": "00",
+      "national_prefix": "",
+      "nsn_lengths": [
+        5
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "XK",
+      "country_name": "XK",
+      "country_name_zh": "",
+      "calling_code": "383",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        8
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "YE",
+      "country_name": "YE",
+      "country_name_zh": "",
+      "calling_code": "967",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        7
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "YT",
+      "country_name": "YT",
+      "country_name_zh": "",
+      "calling_code": "262",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ZA",
+      "country_name": "South Africa",
+      "country_name_zh": "南非",
+      "calling_code": "27",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [
+        "655"
+      ],
+      "mobile_prefixes": [
+        "6",
+        "7",
+        "81",
+        "82",
+        "83",
+        "84"
+      ],
+      "fixed_prefixes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "toll_free_prefixes": [
+        "800"
+      ],
+      "premium_rate_prefixes": [
+        "90"
+      ],
+      "voip_prefixes": [
+        "87"
+      ],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ZM",
+      "country_name": "ZM",
+      "country_name_zh": "",
+      "calling_code": "260",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    },
+    {
+      "country_iso2": "ZW",
+      "country_name": "ZW",
+      "country_name_zh": "",
+      "calling_code": "263",
+      "idd_prefix": "00",
+      "national_prefix": "0",
+      "nsn_lengths": [
+        9
+      ],
+      "mccs": [],
+      "mobile_prefixes": [],
+      "fixed_prefixes": [],
+      "toll_free_prefixes": [],
+      "premium_rate_prefixes": [],
+      "voip_prefixes": [],
+      "carrier_prefixes": [],
+      "mnp_note": ""
+    }
+  ]
+}

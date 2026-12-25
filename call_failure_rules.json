@@ -1,0 +1,542 @@
+{
+  "version": "2026.12.25.1",
+  "updated_at": "2026-12-25T07:30:00Z",
+  "categories": [
+    {
+      "code": "insufficient_balance",
+      "label_en": "Insufficient balance / out of credit",
+      "label_zh": "欠费 / 余额不足",
+      "card_fault": true,
+      "suggested_health_state": "suspended_balance",
+      "pause_outbound": true
+    },
+    {
+      "code": "suspended_or_barred",
+      "label_en": "Line suspended, barred, or banned",
+      "label_zh": "停机 / 封号 / 呼出受限",
+      "card_fault": true,
+      "suggested_health_state": "suspected_banned",
+      "pause_outbound": true
+    },
+    {
+      "code": "service_not_provisioned",
+      "label_en": "VoWiFi or voice service not provisioned",
+      "label_zh": "未开通 VoWiFi / 业务未开通",
+      "card_fault": true,
+      "suggested_health_state": "",
+      "pause_outbound": false
+    },
+    {
+      "code": "callee_issue",
+      "label_en": "Callee unreachable, busy, or invalid number",
+      "label_zh": "被叫问题（空号/占线/关机/拒接/格式错误）",
+      "card_fault": false,
+      "suggested_health_state": "",
+      "pause_outbound": false
+    },
+    {
+      "code": "network_or_carrier_fault",
+      "label_en": "Carrier network, IMS, or egress fault",
+      "label_zh": "运营商网络 / IMS / 出口临时故障",
+      "card_fault": false,
+      "suggested_health_state": "",
+      "pause_outbound": false
+    },
+    {
+      "code": "ussd_unsupported",
+      "label_en": "Carrier IMS does not support USSD over VoWiFi",
+      "label_zh": "运营商 VoWiFi 不支持 USSD (USSI)",
+      "card_fault": false,
+      "suggested_health_state": "",
+      "pause_outbound": false
+    }
+  ],
+  "header_text_rules": [
+    {
+      "id": "hdr_insufficient_balance",
+      "category": "insufficient_balance",
+      "sub_reason": "carrier_balance_rejected",
+      "label_zh": "运营商信令提示欠费/余额不足",
+      "label_en": "Carrier signaling indicates insufficient balance",
+      "pattern": "(?i)(?:insufficient\\s*(?:credit|balance|funds|load)|no\\s*(?:credit|balance|funds)|low\\s*credit|credit\\s*(?:exhausted|depleted|limit)|prepaid\\s*(?:exhausted|expired|no\\s*credit)|payment\\s*required|out\\s*of\\s*credit|余额不足|欠费|話費不足|话费不足|saldo\\s*insuficiente|credito\\s*insufficiente|crédit\\s*insuffisant|kein\\s*guthaben)"
+    },
+    {
+      "id": "hdr_service_not_provisioned",
+      "category": "service_not_provisioned",
+      "sub_reason": "vowifi_or_voice_not_provisioned",
+      "label_zh": "未开通 VoWiFi 或语音业务权限",
+      "label_en": "VoWiFi or voice service not provisioned on SIM",
+      "pattern": "(?i)(?:vowifi\\s*not\\s*(?:allowed|enabled|provisioned|subscribed)|wifi\\s*calling\\s*not\\s*(?:allowed|enabled|provisioned)|not\\s*provisioned|service\\s*not\\s*(?:subscribed|authorized|allowed)|roaming\\s*(?:barred|not\\s*allowed|restricted)|unsubscribed\\s*service|未开通|未開通)"
+    },
+    {
+      "id": "hdr_suspended_or_barred",
+      "category": "suspended_or_barred",
+      "sub_reason": "outgoing_barred_or_suspended",
+      "label_zh": "运营商提示停机/封号/呼出限制",
+      "label_en": "Carrier signaling indicates suspended or barred account",
+      "pattern": "(?i)(?:outgoing\\s*calls?\\s*barred|operator\\s*determined\\s*barring|\\bodb\\b|subscriber\\s*(?:suspended|barred|deactivated|terminated|blocked)|account\\s*(?:suspended|barred|blocked|closed|inactive)|sim\\s*(?:suspended|blocked|deactivated)|permanently\\s*barred|fraud\\s*block|停机|停機|暂停服务|暫停服務|已销户|已銷戶|呼出限制|限制呼出|封停|sospes[oa]|gesperrt|suspendid[oa]|suspendu)"
+    },
+    {
+      "id": "hdr_ussd_unsupported",
+      "category": "ussd_unsupported",
+      "sub_reason": "ussi_not_supported",
+      "label_zh": "运营商 IMS 不支持 USSI 协议",
+      "label_en": "Carrier IMS rejected USSI content type or method",
+      "pattern": "(?i)(?:vnd\\.3gpp\\.ussd|ussd\\s*not\\s*supported|unsupported\\s*media\\s*type.*ussd|ussi\\s*not\\s*supported)"
+    },
+    {
+      "id": "hdr_callee_invalid_or_unallocated",
+      "category": "callee_issue",
+      "sub_reason": "callee_unallocated_or_invalid",
+      "label_zh": "被叫空号或号码格式错误",
+      "label_en": "Unallocated or invalid destination number",
+      "pattern": "(?i)(?:unallocated|unassigned\\s*number|invalid\\s*number|number\\s*not\\s*in\\s*service|does\\s*not\\s*exist|address\\s*incomplete|空号|空號|号码不存在)"
+    }
+  ],
+  "q850_rules": [
+    {
+      "cause": 1,
+      "name": "UNALLOCATED_NUMBER",
+      "category": "callee_issue",
+      "sub_reason": "unallocated_number",
+      "label_zh": "被叫空号 / 未分配号码",
+      "label_en": "Unallocated number"
+    },
+    {
+      "cause": 3,
+      "name": "NO_ROUTE_DESTINATION",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "no_route_to_destination",
+      "label_zh": "无到达目标号码的路由",
+      "label_en": "No route to destination"
+    },
+    {
+      "cause": 16,
+      "name": "NORMAL_CLEARING",
+      "category": "callee_issue",
+      "sub_reason": "normal_clearing",
+      "label_zh": "正常挂机",
+      "label_en": "Normal call clearing"
+    },
+    {
+      "cause": 17,
+      "name": "USER_BUSY",
+      "category": "callee_issue",
+      "sub_reason": "user_busy",
+      "label_zh": "被叫占线",
+      "label_en": "User busy"
+    },
+    {
+      "cause": 18,
+      "name": "NO_USER_RESPONSE",
+      "category": "callee_issue",
+      "sub_reason": "no_user_response",
+      "label_zh": "被叫无响应 / 关机",
+      "label_en": "No user response"
+    },
+    {
+      "cause": 19,
+      "name": "NO_ANSWER",
+      "category": "callee_issue",
+      "sub_reason": "no_answer",
+      "label_zh": "被叫无人接听",
+      "label_en": "No answer from user"
+    },
+    {
+      "cause": 20,
+      "name": "SUBSCRIBER_ABSENT",
+      "category": "callee_issue",
+      "sub_reason": "subscriber_absent",
+      "label_zh": "被叫关机或不在服务区",
+      "label_en": "Subscriber absent"
+    },
+    {
+      "cause": 21,
+      "name": "CALL_REJECTED",
+      "category": "suspended_or_barred",
+      "sub_reason": "call_rejected_q850_21",
+      "label_zh": "呼叫被运营商或风控拒绝（疑似停机/呼出受限）",
+      "label_en": "Call rejected by network (possible barring/suspension)"
+    },
+    {
+      "cause": 22,
+      "name": "NUMBER_CHANGED",
+      "category": "callee_issue",
+      "sub_reason": "number_changed",
+      "label_zh": "被叫号码已变更",
+      "label_en": "Number changed"
+    },
+    {
+      "cause": 27,
+      "name": "DESTINATION_OUT_OF_ORDER",
+      "category": "callee_issue",
+      "sub_reason": "destination_out_of_order",
+      "label_zh": "被叫终端故障",
+      "label_en": "Destination out of order"
+    },
+    {
+      "cause": 28,
+      "name": "INVALID_NUMBER_FORMAT",
+      "category": "callee_issue",
+      "sub_reason": "invalid_number_format",
+      "label_zh": "被叫号码格式错误",
+      "label_en": "Invalid number format"
+    },
+    {
+      "cause": 31,
+      "name": "NORMAL_UNSPECIFIED",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "normal_unspecified",
+      "label_zh": "运营商未指明原因释放",
+      "label_en": "Normal, unspecified"
+    },
+    {
+      "cause": 34,
+      "name": "NORMAL_CIRCUIT_CONGESTION",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "circuit_congestion",
+      "label_zh": "运营商电路拥塞",
+      "label_en": "No circuit/channel available"
+    },
+    {
+      "cause": 38,
+      "name": "NETWORK_OUT_OF_ORDER",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "network_out_of_order",
+      "label_zh": "运营商网络故障",
+      "label_en": "Network out of order"
+    },
+    {
+      "cause": 41,
+      "name": "NORMAL_TEMPORARY_FAILURE",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "temporary_failure",
+      "label_zh": "运营商网络临时故障",
+      "label_en": "Temporary failure"
+    },
+    {
+      "cause": 42,
+      "name": "SWITCH_CONGESTION",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "switch_congestion",
+      "label_zh": "运营商交换机拥塞",
+      "label_en": "Switching equipment congestion"
+    },
+    {
+      "cause": 47,
+      "name": "RESOURCE_UNAVAILABLE",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "resource_unavailable",
+      "label_zh": "运营商资源不可用",
+      "label_en": "Resource unavailable"
+    },
+    {
+      "cause": 50,
+      "name": "FACILITY_NOT_SUBSCRIBED",
+      "category": "service_not_provisioned",
+      "sub_reason": "facility_not_subscribed",
+      "label_zh": "业务未开通 / 未订阅",
+      "label_en": "Requested facility not subscribed"
+    },
+    {
+      "cause": 52,
+      "name": "OUTGOING_CALLS_BARRED",
+      "category": "suspended_or_barred",
+      "sub_reason": "outgoing_calls_barred",
+      "label_zh": "呼出被运营商禁止（停机/ODB 限制）",
+      "label_en": "Outgoing calls barred"
+    },
+    {
+      "cause": 54,
+      "name": "INCOMING_CALLS_BARRED",
+      "category": "callee_issue",
+      "sub_reason": "incoming_calls_barred",
+      "label_zh": "被叫禁止呼入",
+      "label_en": "Incoming calls barred"
+    },
+    {
+      "cause": 55,
+      "name": "INCOMING_CALLS_BARRED_CUG",
+      "category": "suspended_or_barred",
+      "sub_reason": "cug_barred",
+      "label_zh": "闭合用户群呼出受限",
+      "label_en": "Calls barred within CUG"
+    },
+    {
+      "cause": 57,
+      "name": "BEARERCAPABILITY_NOTAUTH",
+      "category": "suspended_or_barred",
+      "sub_reason": "bearer_not_authorized",
+      "label_zh": "语音承载权限未授权（停机或禁呼）",
+      "label_en": "Bearer capability not authorized"
+    },
+    {
+      "cause": 58,
+      "name": "BEARERCAPABILITY_NOTAVAIL",
+      "category": "service_not_provisioned",
+      "sub_reason": "bearer_not_available",
+      "label_zh": "当前语音承载能力不可用",
+      "label_en": "Bearer capability not presently available"
+    },
+    {
+      "cause": 63,
+      "name": "SERVICE_NOT_AVAILABLE",
+      "category": "service_not_provisioned",
+      "sub_reason": "service_not_available",
+      "label_zh": "运营商未提供此语音服务",
+      "label_en": "Service or option not available"
+    },
+    {
+      "cause": 65,
+      "name": "BEARERCAPABILITY_NOTIMPL",
+      "category": "service_not_provisioned",
+      "sub_reason": "bearer_not_implemented",
+      "label_zh": "运营商未实现该承载能力",
+      "label_en": "Bearer capability not implemented"
+    },
+    {
+      "cause": 88,
+      "name": "INCOMPATIBLE_DESTINATION",
+      "category": "callee_issue",
+      "sub_reason": "incompatible_destination",
+      "label_zh": "被叫终端媒体/编码不兼容",
+      "label_en": "Incompatible destination"
+    },
+    {
+      "cause": 102,
+      "name": "RECOVERY_ON_TIMER_EXPIRE",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "timer_expired",
+      "label_zh": "信令超时无响应",
+      "label_en": "Recovery on timer expiry"
+    },
+    {
+      "cause": 127,
+      "name": "INTERWORKING",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "interworking_error",
+      "label_zh": "运营商互通异常",
+      "label_en": "Interworking, unspecified"
+    }
+  ],
+  "sip_status_rules": [
+    {
+      "status": 402,
+      "category": "insufficient_balance",
+      "sub_reason": "sip_402_payment_required",
+      "label_zh": "欠费 / 余额不足（SIP 402）",
+      "label_en": "Payment Required (SIP 402)"
+    },
+    {
+      "status": 403,
+      "category": "suspended_or_barred",
+      "sub_reason": "sip_403_forbidden",
+      "label_zh": "呼出被运营商拒绝（SIP 403，疑似停机/封号/欠费停呼）",
+      "label_en": "Forbidden by carrier (SIP 403)"
+    },
+    {
+      "status": 404,
+      "category": "callee_issue",
+      "sub_reason": "sip_404_not_found",
+      "label_zh": "被叫空号（SIP 404）",
+      "label_en": "Destination not found (SIP 404)"
+    },
+    {
+      "status": 408,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_408_timeout",
+      "label_zh": "呼叫超时（SIP 408）",
+      "label_en": "Request timeout (SIP 408)"
+    },
+    {
+      "status": 415,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_415_unsupported_media",
+      "label_zh": "运营商不支持该媒体/内容类型（SIP 415）",
+      "label_en": "Unsupported media type (SIP 415)"
+    },
+    {
+      "status": 480,
+      "category": "callee_issue",
+      "sub_reason": "sip_480_temporarily_unavailable",
+      "label_zh": "被叫暂时无法接通 / 关机（SIP 480）",
+      "label_en": "Callee temporarily unavailable (SIP 480)"
+    },
+    {
+      "status": 484,
+      "category": "callee_issue",
+      "sub_reason": "sip_484_address_incomplete",
+      "label_zh": "被叫号码不完整或格式错误（SIP 484）",
+      "label_en": "Address incomplete (SIP 484)"
+    },
+    {
+      "status": 486,
+      "category": "callee_issue",
+      "sub_reason": "sip_486_busy_here",
+      "label_zh": "被叫占线（SIP 486）",
+      "label_en": "Callee busy (SIP 486)"
+    },
+    {
+      "status": 487,
+      "category": "callee_issue",
+      "sub_reason": "sip_487_cancelled",
+      "label_zh": "主叫取消呼叫（SIP 487）",
+      "label_en": "Call cancelled (SIP 487)"
+    },
+    {
+      "status": 488,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_488_not_acceptable",
+      "label_zh": "媒体协商失败（SIP 488）",
+      "label_en": "Not acceptable here (SIP 488)"
+    },
+    {
+      "status": 500,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_500_server_error",
+      "label_zh": "运营商 IMS 服务器内部错误（SIP 500）",
+      "label_en": "Carrier server error (SIP 500)"
+    },
+    {
+      "status": 501,
+      "category": "service_not_provisioned",
+      "sub_reason": "sip_501_not_implemented",
+      "label_zh": "运营商未实现该业务能力（SIP 501）",
+      "label_en": "Not implemented by carrier (SIP 501)"
+    },
+    {
+      "status": 503,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_503_service_unavailable",
+      "label_zh": "运营商网络/出口暂时不可用（SIP 503）",
+      "label_en": "Service unavailable (SIP 503)"
+    },
+    {
+      "status": 504,
+      "category": "network_or_carrier_fault",
+      "sub_reason": "sip_504_gateway_timeout",
+      "label_zh": "运营商网关超时（SIP 504）",
+      "label_en": "Server time-out (SIP 504)"
+    },
+    {
+      "status": 600,
+      "category": "callee_issue",
+      "sub_reason": "sip_600_busy_everywhere",
+      "label_zh": "被叫全网占线（SIP 600）",
+      "label_en": "Busy everywhere (SIP 600)"
+    },
+    {
+      "status": 603,
+      "category": "callee_issue",
+      "sub_reason": "sip_603_decline",
+      "label_zh": "被叫拒接（SIP 603）",
+      "label_en": "Callee declined (SIP 603)"
+    },
+    {
+      "status": 604,
+      "category": "callee_issue",
+      "sub_reason": "sip_604_does_not_exist",
+      "label_zh": "被叫号码不存在（SIP 604）",
+      "label_en": "Does not exist anywhere (SIP 604)"
+    }
+  ],
+  "registration_rules": [
+    {
+      "reason": "EAP_AKA_403",
+      "category": "suspended_or_barred",
+      "sub_reason": "aka_permanent_reject",
+      "label_zh": "SIM 卡鉴权被运营商永久拒绝（停机/销户/未激活）",
+      "label_en": "EAP-AKA permanently rejected (SIM suspended/deactivated)"
+    },
+    {
+      "reason": "AKA_PERMANENT_REJECT",
+      "category": "suspended_or_barred",
+      "sub_reason": "aka_permanent_reject",
+      "label_zh": "SIM 卡鉴权永久拒绝（停机/销户）",
+      "label_en": "AKA permanently rejected"
+    },
+    {
+      "reason": "AKA_REJECTED",
+      "category": "suspended_or_barred",
+      "sub_reason": "aka_rejected",
+      "label_zh": "SIM 卡鉴权失败",
+      "label_en": "AKA rejected"
+    },
+    {
+      "reason": "IMS_REGISTER_403",
+      "category": "suspended_or_barred",
+      "sub_reason": "ims_register_403",
+      "label_zh": "IMS 注册被拒绝（403：停机或未开通 VoWiFi）",
+      "label_en": "IMS REGISTER 403 Forbidden"
+    },
+    {
+      "reason": "IMS_REGISTER_404",
+      "category": "suspended_or_barred",
+      "sub_reason": "ims_register_404",
+      "label_zh": "IMS 用户不存在（404：已销户或未开户）",
+      "label_en": "IMS REGISTER 404 Not Found"
+    },
+    {
+      "reason": "IMS_PERMANENT_REJECT",
+      "category": "suspended_or_barred",
+      "sub_reason": "ims_permanent_reject",
+      "label_zh": "IMS 永久拒绝注册",
+      "label_en": "IMS permanent reject"
+    },
+    {
+      "reason": "IMS_FORBIDDEN",
+      "category": "suspended_or_barred",
+      "sub_reason": "ims_forbidden",
+      "label_zh": "IMS 禁止注册",
+      "label_en": "IMS forbidden"
+    },
+    {
+      "reason": "EGRESS_UDP_BLOCKED",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "egress_udp_blocked",
+      "label_zh": "出口节点 UDP 500/4500 被阻断",
+      "label_en": "Egress UDP 500/4500 blocked"
+    },
+    {
+      "reason": "LINE_OFFLINE",
+      "category": "network_or_carrier_fault",
+      "sub_reason": "line_offline",
+      "label_zh": "线路未上线（VoWiFi 未连接）",
+      "label_en": "Line offline"
+    },
+    {
+      "reason": "IMS_VOICE_UNAVAILABLE",
+      "category": "service_not_provisioned",
+      "sub_reason": "ims_voice_unavailable",
+      "label_zh": "IMS 语音未就绪",
+      "label_en": "IMS voice registration unavailable"
+    }
+  ],
+  "text_keyword_rules": [
+    {
+      "id": "txt_insufficient_balance",
+      "category": "insufficient_balance",
+      "sub_reason": "text_balance_exhausted",
+      "label_zh": "运营商文本提示欠费/余额不足",
+      "label_en": "Carrier message indicates insufficient balance",
+      "pattern": "(?i)(?:insufficient\\s*(?:balance|credit|load|funds)|zero\\s*balance|no\\s*(?:balance|credit|load)|out\\s*of\\s*credit|top\\s*up\\s*(?:now|to\\s*continue)|recharge\\s*(?:now|your\\s*account)|余额不足|已欠费|话费不足|餘額不足|話費不足|saldo\\s*(?:insuficiente|agotado|zerado)|credito\\s*(?:insufficiente|esaurito)|crédit\\s*(?:insuffisant|épuisé)|kein\\s*guthaben|geen\\s*tegoed|ยอดเงินไม่เพียงพอ|baki\\s*tidak\\s*mencukupi|pulsa\\s*tidak\\s*cukup)"
+    },
+    {
+      "id": "txt_suspended_or_barred",
+      "category": "suspended_or_barred",
+      "sub_reason": "text_suspended_or_barred",
+      "label_zh": "运营商文本提示停机/封号/受限",
+      "label_en": "Carrier message indicates suspension or barring",
+      "pattern": "(?i)(?:account\\s*(?:suspended|barred|deactivated|terminated|blocked)|sim\\s*(?:suspended|deactivated|blocked|expired)|number\\s*(?:suspended|disconnected|deactivated|terminated)|outgoing\\s*(?:calls?|services?)\\s*(?:barred|suspended|restricted)|已停机|欠费停机|暂停服务|已销户|已停機|暫停服務|已銷戶|封停|linea\\s*suspendida|utenza\\s*sospesa|ligne\\s*suspendue|anschluss\\s*gesperrt|ถูกระงับ|talian\\s*disekat|nomor\\s*diblokir)"
+    },
+    {
+      "id": "txt_service_not_provisioned",
+      "category": "service_not_provisioned",
+      "sub_reason": "text_service_not_provisioned",
+      "label_zh": "运营商文本提示业务未开通或受限",
+      "label_en": "Carrier message indicates service not provisioned",
+      "pattern": "(?i)(?:not\\s*subscribed|service\\s*not\\s*(?:active|activated|available\\s*for\\s*your\\s*plan)|vowifi\\s*not\\s*enabled|roaming\\s*not\\s*activated|未开通|未開通|未激活)"
+    }
+  ],
+  "carrier_overrides": []
+}
