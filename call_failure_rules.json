@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.25.1",
+  "version": "2026.12.25.2",
   "updated_at": "2026-12-25T07:30:00Z",
   "categories": [
     {
@@ -519,7 +519,7 @@
       "sub_reason": "text_balance_exhausted",
       "label_zh": "运营商文本提示欠费/余额不足",
       "label_en": "Carrier message indicates insufficient balance",
-      "pattern": "(?i)(?:insufficient\\s*(?:balance|credit|load|funds)|zero\\s*balance|no\\s*(?:balance|credit|load)|out\\s*of\\s*credit|top\\s*up\\s*(?:now|to\\s*continue)|recharge\\s*(?:now|your\\s*account)|余额不足|已欠费|话费不足|餘額不足|話費不足|saldo\\s*(?:insuficiente|agotado|zerado)|credito\\s*(?:insufficiente|esaurito)|crédit\\s*(?:insuffisant|épuisé)|kein\\s*guthaben|geen\\s*tegoed|ยอดเงินไม่เพียงพอ|baki\\s*tidak\\s*mencukupi|pulsa\\s*tidak\\s*cukup)"
+      "pattern": "(?i)(?:insufficient\\s*(?:balance|credit|load|funds)|zero\\s*balance|no\\s*(?:balance|credit|load)|out\\s*of\\s*credit|credit\\s*(?:exhausted|depleted|expired)|balance\\s*(?:exhausted|depleted|expired)|余额不足|已欠费|话费不足|餘額不足|話費不足|saldo\\s*(?:insuficiente|agotado|zerado)|credito\\s*(?:insufficiente|esaurito)|crédit\\s*(?:insuffisant|épuisé)|kein\\s*guthaben|geen\\s*tegoed|ยอดเงินไม่เพียงพอ|baki\\s*tidak\\s*mencukupi|pulsa\\s*tidak\\s*cukup)"
     },
     {
       "id": "txt_suspended_or_barred",
@@ -535,7 +535,7 @@
       "sub_reason": "text_service_not_provisioned",
       "label_zh": "运营商文本提示业务未开通或受限",
       "label_en": "Carrier message indicates service not provisioned",
-      "pattern": "(?i)(?:not\\s*subscribed|service\\s*not\\s*(?:active|activated|available\\s*for\\s*your\\s*plan)|vowifi\\s*not\\s*enabled|roaming\\s*not\\s*activated|未开通|未開通|未激活)"
+      "pattern": "(?i)(?:(?:vowifi|wifi\\s*calling|ims|voice|calling|roaming|this\\s*service)\\s*(?:is\\s*)?not\\s*(?:subscribed|active|activated|enabled|provisioned|available)|service\\s*not\\s*(?:active|activated|available\\s*for\\s*your\\s*plan)|(?:vowifi|ims|语音|通话|本业务|主叫|呼出|国际漫游|该服务)\\s*(?:未开通|未開通|未激活))"
     }
   ],
   "carrier_overrides": []
